@@ -36,7 +36,7 @@ Practice history is stored in the browser (localStorage): `cc4.hist`, `cc4.pz`, 
 ## Deploy
 
 ```sh
-netlify deploy --prod --dir . --site 15f54cdf-18d0-4974-bb65-87c44732bd72
+netlify deploy --prod --dir . --site yazan-chess-coach
 ```
 
 ## Testing the core logic
