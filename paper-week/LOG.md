@@ -323,6 +323,9 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
 ### After the close (Fri 11-27)
 - 18:14 ET NEWS SLS: Yahoo headline "SELLAS (SLS) Cleared A Phase 3 Hurdle, Is It Still Below Fair Value?" (a valuation/opinion piece; the article could not be read, the proxy blocks finance.yahoo.com, so its details are unverified). Not a sell trigger (no buyout, halt, fraud, bankruptcy or delisting). HOLD SLS 53, stop 10.98 unchanged.
 
+## Mon 2026-11-30
+- 01:05 ET NEWS SLS: Stocktwits headline "SLS Stock Tracks Best Month Since June After Leukemia Vaccine Win, Sellas CEO To Ring Nasdaq Bell Amid Buyout Buzz". 'Buyout buzz' is a RUMOR, not an agreed deal, so it is not a sell trigger. Article not readable (proxy blocks stocktwits.com); unverified. HOLD SLS 53, stop 10.98 unchanged.
+
 ## Scheduled check-ins
 
 All New York time, Monday to Friday, into this chat. Delete all of them after the final report.
