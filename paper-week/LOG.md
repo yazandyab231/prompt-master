@@ -328,6 +328,8 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
 - 08:45 PRE-MARKET: watcher running; all 6 stops OPEN (nearest: ECO 81.12 vs stop 69.59, 14% room). Holdings news since Fri: ECO valuation opinion piece (not material); SLS 'buyout buzz' headline at 01:05 (rumor, logged above, hold). Pre-market prints: SLS 14.15 (+3.6% vs Fri 13.66), ERAS 17.00 (+0.8%), ECO 81.86 (+0.9%), SN 237.00 (flat); RXO and VSXY no trades yet. SPY pre-market 730.37 vs Fri 728.32 (+0.3%). Dividends: only ECO $7.00 ex 11-20, already credited ($56). Crypto: BTC 59,164 vs 50d 72,828, ETH 1,645 vs 50d 2,099, both BELOW, stay out. No empty slot (6/6 held, cash $621.87), so no refill plan. VSXY earnings due this week (per the 11-27 preview; date not re-checked).
 - 09:53 ENTRIES: none planned (6/6 held). All stops OPEN. Live: ERAS 17.32 (+2.7% today), ECO 80.97, RXO 29.34, SLS 14.58 (+6.7%), VSXY 100.25 (+6.4%), SN 236.46. Account $5081.94 (+1.6% vs $5,000) vs bench $4833.53 (SPY 731.91, +0.5% today); AHEAD $248.41.
 - 10:27 MOVE VSXY: +8.2% today (101.95 vs Fri 94.23; +7.7% since our 94.68 buy). No headline found in the last 72h, so the cause is unknown (earnings due this week per the 11-27 preview). Not a sell trigger: HOLD VSXY 7, stop 75.74.
+- 15:33 DAILY SUMMARY: all stops OPEN. ERAS 17.07 (+15.2%), ECO 83.50 (+4.0% with the dividend), RXO 29.09 (+2.4%), SLS 14.36 (+4.6%), VSXY 103.56 (+9.4%), SN 236.09 (+5.6%). Account $5093.52 (+1.9% vs $5,000), +$118.94 today (vs Fri close $4974.58).
+- SPY 734.12 (+0.8% today), bench $4848.16 (-3.0%); AHEAD $245.36. SPY 200d 733.61: back ABOVE (info only).
 
 ## Scheduled check-ins
 
