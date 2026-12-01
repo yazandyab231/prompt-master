@@ -336,6 +336,7 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
 
 - 08:45 PRE-MARKET: watcher running (quiet overnight, no new headlines on holdings). Stops all OPEN; nearest ECO 16.5% room. Pre: ERAS 17.46, ECO 84.50, RXO 29.11, SLS 14.82, SN 234.99, VSXY no trades; SPY pre 735.57. News: SN 08:30 product launch (Shark Jet), not material, HOLD. BTC 60,655 / ETH 1,703 still below 50d (72,414 / 2,085): crypto stays out. No empty slot, no refill. VSXY earnings: 'next week' per the 11-26 headline; exact date NOT verified (Nasdaq/Yahoo date lookups returned nothing). Hold through it per rules.
 - 09:53 ENTRIES: none planned, none made. Stops all OPEN. Account $5180.61 vs bench $4868.47 (SPY 737.20), AHEAD $312.14. SLS 15.75 (+8.2% today).
+- 09:56 MOVE SLS: +9.1% (15.89), no new headline in 24h (Nov 30 'buyout buzz' still unverified rumor). HOLD per rules.
 
 ## Scheduled check-ins
 
