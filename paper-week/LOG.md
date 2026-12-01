@@ -338,6 +338,8 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
 - 09:53 ENTRIES: none planned, none made. Stops all OPEN. Account $5180.61 vs bench $4868.47 (SPY 737.20), AHEAD $312.14. SLS 15.75 (+8.2% today).
 - 09:56 MOVE SLS: +9.1% (15.89), no new headline in 24h (Nov 30 'buyout buzz' still unverified rumor). HOLD per rules.
 - 12:12 NEWS SN: 'Jim Cramer's SharkNinja pick faces a holiday test after tariff refunds' (opinion piece, no company event). HOLD.
+- 15:33 DAILY SUMMARY: all stops OPEN. ERAS 17.66 (+19.2%), ECO 84.20 (+4.8% with the dividend), RXO 29.47 (+3.8%), SLS 16.74 (+21.9%), VSXY 100.77 (+6.4%), SN 237.38 (+6.2%). Account $5249.24 (+5.0% vs $5,000), +$139.09 today (vs Mon close $5110.15).
+- SPY 739.41 (+0.9% today), bench $4883.06 (-2.3%); AHEAD $366.18. SPY 200d 733.89: above (info only).
 
 ## Scheduled check-ins
 
