@@ -330,6 +330,11 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
 - 10:27 MOVE VSXY: +8.2% today (101.95 vs Fri 94.23; +7.7% since our 94.68 buy). No headline found in the last 72h, so the cause is unknown (earnings due this week per the 11-27 preview). Not a sell trigger: HOLD VSXY 7, stop 75.74.
 - 15:33 DAILY SUMMARY: all stops OPEN. ERAS 17.07 (+15.2%), ECO 83.50 (+4.0% with the dividend), RXO 29.09 (+2.4%), SLS 14.36 (+4.6%), VSXY 103.56 (+9.4%), SN 236.09 (+5.6%). Account $5093.52 (+1.9% vs $5,000), +$118.94 today (vs Fri close $4974.58).
 - SPY 734.12 (+0.8% today), bench $4848.16 (-3.0%); AHEAD $245.36. SPY 200d 733.61: back ABOVE (info only).
+- Mon official close: ERAS 17.26, ECO 83.38, RXO 29.15, SLS 14.56, VSXY 103.08, SN 235.70 -> account $5110.15; SPY 732.92 -> bench $4840.20; AHEAD $269.95.
+
+## Tue 2026-12-01
+
+- 08:45 PRE-MARKET: watcher running (quiet overnight, no new headlines on holdings). Stops all OPEN; nearest ECO 16.5% room. Pre: ERAS 17.46, ECO 84.50, RXO 29.11, SLS 14.82, SN 234.99, VSXY no trades; SPY pre 735.57. News: SN 08:30 product launch (Shark Jet), not material, HOLD. BTC 60,655 / ETH 1,703 still below 50d (72,414 / 2,085): crypto stays out. No empty slot, no refill. VSXY earnings: 'next week' per the 11-26 headline; exact date NOT verified (Nasdaq/Yahoo date lookups returned nothing). Hold through it per rules.
 
 ## Scheduled check-ins
 
