@@ -101,7 +101,7 @@ def main(argv):
                 if MATERIAL.search(title):
                     events.append("EVENT news %s %s | %s | %s" % (sym, pub[5:22], title, link))
             st["seen"][sym] = list(seen)[-300:]
-        if time.time() - last_px >= 300 and now.weekday() < 5 and 9 * 60 + 30 <= now.hour * 60 + now.minute <= 16 * 60:
+        if time.time() - last_px >= 300 and now.weekday() < 5 and 9 * 60 + 35 <= now.hour * 60 + now.minute <= 16 * 60:
             last_px = time.time()
             for sym, _ in hold:
                 try:
