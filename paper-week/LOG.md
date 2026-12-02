@@ -340,6 +340,11 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
 - 12:12 NEWS SN: 'Jim Cramer's SharkNinja pick faces a holiday test after tariff refunds' (opinion piece, no company event). HOLD.
 - 15:33 DAILY SUMMARY: all stops OPEN. ERAS 17.66 (+19.2%), ECO 84.20 (+4.8% with the dividend), RXO 29.47 (+3.8%), SLS 16.74 (+21.9%), VSXY 100.77 (+6.4%), SN 237.38 (+6.2%). Account $5249.24 (+5.0% vs $5,000), +$139.09 today (vs Mon close $5110.15).
 - SPY 739.41 (+0.9% today), bench $4883.06 (-2.3%); AHEAD $366.18. SPY 200d 733.89: above (info only).
+- 15:52 CLOSE: all stops OPEN, nothing sold.
+
+### After the close (Tue 12-01)
+
+- 20:28 / 21:14 ET NEWS SLS: 'Stock looks pricey after a very large run up' (valuation opinion) and 'Climbs 14% ahead of a big moment' (recap; article not opened). No deal, halt, fraud or bankruptcy. HOLD. (Container restarted 21:15; watcher restarted.)
 
 ## Scheduled check-ins
 
