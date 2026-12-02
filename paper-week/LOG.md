@@ -357,6 +357,7 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
 - 13:06 REPORT (owner asked): account $5225.19 (-$18.23 today) vs bench $4890.69 (SPY 740.57); AHEAD $334.50. SN 252.13 (+4.9% today), VSXY 94.53 (-4.6%), SLS 16.01 (-3.8%).
 - 15:33 DAILY SUMMARY: ERAS 18.48 (+24.8%), ECO 83.67 (+4.2% with div), RXO 29.38 (+3.4%), SLS 16.52 (+20.3%), VSXY 97.44 (+2.9%), SN 254.40 (+13.8%). Account $5300.11 (+6.0%), +$56.69 today (vs Tue close $5243.42).
   SPY 740.16 (+0.2% today), bench $4888.02 (-2.2%); AHEAD $412.09. SPY 200d 734.17: above (info only).
+- 15:52 CLOSE: all stops OPEN, nothing sold.
 
 ## Scheduled check-ins
 
