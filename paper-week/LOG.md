@@ -352,6 +352,7 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
 - 08:45 PRE-MARKET: watcher running, quiet overnight (no new headlines after Tue 21:14). Stops all OPEN; nearest ECO 18.0% above its stop. Pre: ERAS 17.63 (no trades), ECO 82.92, RXO no trades, SLS 16.20, VSXY 100.10, SN 241.45; SPY pre 740.88. BTC 59,825 / ETH 1,678 still below their 50d (71,928 / 2,068): crypto stays out. No empty slot, nothing to buy. VSXY earnings expected this week (11-26 headline said 'next week'); exact date still NOT verified. Hold through it.
 - 09:30 FALSE ALARM SLS: watcher said +14.4%, but at 09:30 sharp Yahoo still compared Tue's close (16.65) with Mon's (14.56). Real move: 16.34, -1.9% vs Tue. FIX: watcher now checks moves from 09:35, and the bad alert was cleared so a real SLS 8% move today still alerts.
 - 09:17 NEWS SN: Trefis 'Why is everybody paying a premium for SharkNinja stock?' (valuation opinion). HOLD.
+- 09:53 ENTRIES: none planned (no empty slot, crypto below 50d). Stops all OPEN. ERAS 17.47, ECO 83.12, RXO 29.43, SLS 16.80, VSXY 99.56, SN 247.22. Account $5254.87 (+$11.45 today) vs bench $4887.88 (SPY 740.14); AHEAD $366.99.
 
 ## Scheduled check-ins
 
