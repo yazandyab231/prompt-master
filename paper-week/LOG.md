@@ -345,6 +345,11 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
 ### After the close (Tue 12-01)
 
 - 20:28 / 21:14 ET NEWS SLS: 'Stock looks pricey after a very large run up' (valuation opinion) and 'Climbs 14% ahead of a big moment' (recap; article not opened). No deal, halt, fraud or bankruptcy. HOLD. (Container restarted 21:15; watcher restarted.)
+- Tue official close: ERAS 17.63, ECO 84.88, RXO 29.38, SLS 16.65, VSXY 99.06, SN 240.42 -> account $5243.42 (+$133.27 vs Mon close); SPY 739.05 -> bench $4880.69; AHEAD $362.73.
+
+## Wed 2026-12-02
+
+- 08:45 PRE-MARKET: watcher running, quiet overnight (no new headlines after Tue 21:14). Stops all OPEN; nearest ECO 18.0% above its stop. Pre: ERAS 17.63 (no trades), ECO 82.92, RXO no trades, SLS 16.20, VSXY 100.10, SN 241.45; SPY pre 740.88. BTC 59,825 / ETH 1,678 still below their 50d (71,928 / 2,068): crypto stays out. No empty slot, nothing to buy. VSXY earnings expected this week (11-26 headline said 'next week'); exact date still NOT verified. Hold through it.
 
 ## Scheduled check-ins
 
