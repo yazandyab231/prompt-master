@@ -353,6 +353,8 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
 - 09:30 FALSE ALARM SLS: watcher said +14.4%, but at 09:30 sharp Yahoo still compared Tue's close (16.65) with Mon's (14.56). Real move: 16.34, -1.9% vs Tue. FIX: watcher now checks moves from 09:35, and the bad alert was cleared so a real SLS 8% move today still alerts.
 - 09:17 NEWS SN: Trefis 'Why is everybody paying a premium for SharkNinja stock?' (valuation opinion). HOLD.
 - 09:53 ENTRIES: none planned (no empty slot, crypto below 50d). Stops all OPEN. ERAS 17.47, ECO 83.12, RXO 29.43, SLS 16.80, VSXY 99.56, SN 247.22. Account $5254.87 (+$11.45 today) vs bench $4887.88 (SPY 740.14); AHEAD $366.99.
+- 12:53 NEWS ECO: '3 reasons why growth investors shouldn't overlook Okeanis Eco Tankers' (promo/opinion). HOLD.
+- 13:06 REPORT (owner asked): account $5225.19 (-$18.23 today) vs bench $4890.69 (SPY 740.57); AHEAD $334.50. SN 252.13 (+4.9% today), VSXY 94.53 (-4.6%), SLS 16.01 (-3.8%).
 
 ## Scheduled check-ins
 
