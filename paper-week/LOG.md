@@ -355,6 +355,8 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
 - 09:53 ENTRIES: none planned (no empty slot, crypto below 50d). Stops all OPEN. ERAS 17.47, ECO 83.12, RXO 29.43, SLS 16.80, VSXY 99.56, SN 247.22. Account $5254.87 (+$11.45 today) vs bench $4887.88 (SPY 740.14); AHEAD $366.99.
 - 12:53 NEWS ECO: '3 reasons why growth investors shouldn't overlook Okeanis Eco Tankers' (promo/opinion). HOLD.
 - 13:06 REPORT (owner asked): account $5225.19 (-$18.23 today) vs bench $4890.69 (SPY 740.57); AHEAD $334.50. SN 252.13 (+4.9% today), VSXY 94.53 (-4.6%), SLS 16.01 (-3.8%).
+- 15:33 DAILY SUMMARY: ERAS 18.48 (+24.8%), ECO 83.67 (+4.2% with div), RXO 29.38 (+3.4%), SLS 16.52 (+20.3%), VSXY 97.44 (+2.9%), SN 254.40 (+13.8%). Account $5300.11 (+6.0%), +$56.69 today (vs Tue close $5243.42).
+  SPY 740.16 (+0.2% today), bench $4888.02 (-2.2%); AHEAD $412.09. SPY 200d 734.17: above (info only).
 
 ## Scheduled check-ins
 
