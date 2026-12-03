@@ -1,5 +1,5 @@
 {
-  "cash": 621.87,
+  "cash": 1152.05,
   "positions": [
     {
       "ticker": "ERAS",
@@ -46,18 +46,6 @@
           "date": "2026-11-23",
           "shares": 53.0,
           "cost": 727.69
-        }
-      ]
-    },
-    {
-      "ticker": "VSXY",
-      "shares": 7.0,
-      "lots": [
-        {
-          "id": "VSXY-1",
-          "date": "2026-11-23",
-          "shares": 7.0,
-          "cost": 662.76
         }
       ]
     },

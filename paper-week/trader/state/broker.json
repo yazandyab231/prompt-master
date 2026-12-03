@@ -139,6 +139,16 @@
       "qty": "3",
       "price": 223.63,
       "plain": "BUY 3 SN at 223.63"
+    },
+    {
+      "at": "2026-12-03T09:43:25-05:00",
+      "date": "2026-12-03",
+      "status": "filled",
+      "symbol": "VSXY",
+      "side": "sell",
+      "qty": "7",
+      "price": 75.74,
+      "plain": "SELL 7 VSXY at 75.74"
     }
   ]
 }
