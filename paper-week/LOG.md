@@ -366,6 +366,8 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
 - 07:30 NEWS VSXY EARNINGS (Q3, press release via Yahoo RSS summary): net sales +11% to $1.637B, above guidance; adjusted operating income $18M near the high end; full-year sales guidance RAISED. Also winding down the Adore Me brand. AP snapshot says a net loss (figure cut off). Articles blocked (403), so WHY the stock fell is NOT verified. Pre-market: 96.63 -> 77.8 at 07:30, low 75.00 at 07:45, now ~78.50 (-18.8%). Stop 75.74 (-20% from 94.68). Rule: earnings is not a sell reason -> HOLD; the -20% stop decides on regular-hours bars (a gap below 75.74 fills at the open).
 - 08:08 NEWS SN: Trefis 'What is driving SharkNinja stock higher?' (opinion). HOLD.
 - 08:45 PRE-MARKET: watcher running. Stops OPEN on Wed closes; VSXY only 3.5% above its stop pre-market. Pre: ERAS 18.70, ECO 82.95, RXO no trades, SLS 16.21, VSXY 78.50, SN 253.00; SPY pre 732.90 (below 200d 734.17, info only). BTC 52,234 / ETH 1,546 far below 50d (71,322 / 2,050), 'Bitcoin dives' headline: crypto stays out. No empty slot yet; if VSXY stops, refill at the 09:52 check from a fresh momentum_pick.py.
+- 09:00 NEWS VSXY: 'Reports break-even earnings for Q3' (Zacks/AP recap of the same report). HOLD.
+- 09:35 MOVE VSXY: -19.6% (opened 78.50, low 77.11, last 77.95). Stop 75.74 NOT hit (regular-hours bars). HOLD; the stop stays live.
 
 ## Scheduled check-ins
 
