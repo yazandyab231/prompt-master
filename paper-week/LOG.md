@@ -373,6 +373,7 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
 - 09:47 REFILL PLAN: fresh momentum_pick.py (1336 stocks, 57 pass). Biotech cap full (ERAS, SLS), so MRNA/CLYM/ORKA/ETON/ABSI/RLAY skipped; OPTX/ABCL/IRDM under $50M a day. Pick = OKTA (security software, new industry, $821M a day). News: Q3 beat Tue, fell on outlook Wed, +13% today with cybersecurity stocks; no deal, halt or legal issue. Caveat: buying after a +13% day (rules have no gap filter for momentum refills). Slot = cash 1152.05 - 500 = $652 -> 2 shares at the 09:52 check.
 - 09:53 BUY OKTA: 2 @ 233.02 (live, +10.8% today) = $466.04. Stop 186.41 (-20%). Cash $686.01. Stops on the other 5 all OPEN.
 - 09:53 WATCHER OKTA (new ticker, so it replayed known items): 'Looks fully valued' (valuation opinion) and the Q3 call transcript, both from before the buy; move +10.9% = the same jump we bought into. HOLD.
+- 11:03 NEWS OKTA: 'Can enterprise adoption and AI security extend its growth runway?' (opinion). HOLD.
 
 ## Scheduled check-ins
 
