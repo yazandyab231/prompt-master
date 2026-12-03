@@ -377,6 +377,7 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
 - 13:07 MOVE SLS: +8.4% (18.07), no new headline. HOLD.
 - 15:33 DAILY SUMMARY: ERAS 18.73 (+26.5%), ECO 79.63 (-0.4% with div), RXO 29.59 (+4.2%), SLS 17.86 (+30.1%), SN 258.40 (+15.5%), OKTA 234.61 (+0.7%); cash $686.01. Account $5219.76 (+4.4%), -$79.30 today (vs Wed close $5299.06; VSXY stop cost -$132.58 realized).
   SPY 738.71 (0.0% today), bench $4878.41 (-2.4%); AHEAD $341.35. SPY 200d 734.43: above (info only).
+- 15:51 CLOSE: all 6 stops OPEN, nothing sold.
 
 ## Scheduled check-ins
 
