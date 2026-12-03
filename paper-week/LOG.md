@@ -374,6 +374,7 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
 - 09:53 BUY OKTA: 2 @ 233.02 (live, +10.8% today) = $466.04. Stop 186.41 (-20%). Cash $686.01. Stops on the other 5 all OPEN.
 - 09:53 WATCHER OKTA (new ticker, so it replayed known items): 'Looks fully valued' (valuation opinion) and the Q3 call transcript, both from before the buy; move +10.9% = the same jump we bought into. HOLD.
 - 11:03 NEWS OKTA: 'Can enterprise adoption and AI security extend its growth runway?' (opinion). HOLD.
+- 13:07 MOVE SLS: +8.4% (18.07), no new headline. HOLD.
 
 ## Scheduled check-ins
 
