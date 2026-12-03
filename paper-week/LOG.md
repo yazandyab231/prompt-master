@@ -371,6 +371,7 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
 - 09:43 STOP VSXY: the 09:36 bar fell to 75.00 (below 75.74). SOLD 7 @ 75.74 (stop price) = $530.18. Loss -$132.58 (-20.0%) vs entry 94.68. Cash $1152.05. (Real money could have filled lower: it traded down to 74.22 by 09:41.) Slot empty -> refill at the 09:52 check from a fresh momentum_pick.py.
 - 09:43 NEWS ERAS: 'How investors are reacting to Erasca early cancer trial results' (recap of the 11-27 data). HOLD.
 - 09:47 REFILL PLAN: fresh momentum_pick.py (1336 stocks, 57 pass). Biotech cap full (ERAS, SLS), so MRNA/CLYM/ORKA/ETON/ABSI/RLAY skipped; OPTX/ABCL/IRDM under $50M a day. Pick = OKTA (security software, new industry, $821M a day). News: Q3 beat Tue, fell on outlook Wed, +13% today with cybersecurity stocks; no deal, halt or legal issue. Caveat: buying after a +13% day (rules have no gap filter for momentum refills). Slot = cash 1152.05 - 500 = $652 -> 2 shares at the 09:52 check.
+- 09:53 BUY OKTA: 2 @ 233.02 (live, +10.8% today) = $466.04. Stop 186.41 (-20%). Cash $686.01. Stops on the other 5 all OPEN.
 
 ## Scheduled check-ins
 

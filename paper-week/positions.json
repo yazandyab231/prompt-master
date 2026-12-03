@@ -54,6 +54,17 @@
       "stop": 178.9,
       "kind": "momentum",
       "exit_by": "2026-12-11"
+    },
+    {
+      "symbol": "OKTA",
+      "name": "Okta (security software)",
+      "qty": 2,
+      "entry": 233.02,
+      "date": "2026-12-03",
+      "time": "09:53",
+      "stop": 186.41,
+      "kind": "momentum",
+      "exit_by": "2026-12-11"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "cash": 1152.05,
+  "cash": 686.01,
   "positions": [
     {
       "ticker": "ERAS",
@@ -58,6 +58,18 @@
           "date": "2026-11-23",
           "shares": 3.0,
           "cost": 670.89
+        }
+      ]
+    },
+    {
+      "ticker": "OKTA",
+      "shares": 2.0,
+      "lots": [
+        {
+          "id": "OKTA-1",
+          "date": "2026-12-03",
+          "shares": 2.0,
+          "cost": 466.04
         }
       ]
     }

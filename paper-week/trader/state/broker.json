@@ -149,6 +149,16 @@
       "qty": "7",
       "price": 75.74,
       "plain": "SELL 7 VSXY at 75.74"
+    },
+    {
+      "at": "2026-12-03T09:53:22-05:00",
+      "date": "2026-12-03",
+      "status": "filled",
+      "symbol": "OKTA",
+      "side": "buy",
+      "qty": "2",
+      "price": 233.02,
+      "plain": "BUY 2 OKTA at 233.02"
     }
   ]
 }
