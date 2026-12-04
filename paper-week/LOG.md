@@ -390,6 +390,8 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
   Crypto: BTC 52430 < 50-day 70738, ETH 1588 < 50-day 2034: stay out. No empty slots, no refill.
 - 09:52 ENTRIES: watcher running; all 6 stops OPEN (ERAS 19.00, ECO 80.29, RXO 29.63, SLS 17.72, SN 261.00,
   OKTA 234.97). Nothing planned, nothing bought.
+- 12:01 NEWS: OKTA "surged as AI agent proliferation fuels identity security demand" (recap/opinion piece) and SN
+  "up 18.8% since last earnings" (recap): no deal, halt, fraud or bankruptcy: HOLD both.
 
 ## Scheduled check-ins
 
