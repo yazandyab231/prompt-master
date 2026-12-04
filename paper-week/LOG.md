@@ -379,6 +379,16 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
   SPY 738.71 (0.0% today), bench $4878.41 (-2.4%); AHEAD $341.35. SPY 200d 734.43: above (info only).
 - 15:51 CLOSE: all 6 stops OPEN, nothing sold.
 
+## Fri 2026-12-04
+
+- 08:44 PRE-MARKET: watcher running; all 6 stops OPEN. Thu official closes: ERAS 18.71, ECO 79.99, RXO 29.61, SLS 17.66,
+  SN 257.99, OKTA 232.17, SPY 739.18 (200-day 734.43, above). Account at the Thu close $5205.58 (+4.1%) vs bench $4881.54
+  (6.6040 x 739.18): AHEAD $324.04 (15:33 estimate was $5219.76). Pre-market: ERAS 18.65, ECO 80.23, SLS 17.79, SN 259.38,
+  OKTA 233.00, SPY 737.21; RXO no pre-market quote. News (16h): SLS headline that 3 directors disclosed planned share sales
+  (not a sell trigger: hold); OKTA post-earnings and opinion pieces, plus macro (tech futures weak on OpenAI news): hold.
+  Nothing material (no deal, halt, fraud, bankruptcy). Dividends: only ECO $7.00 (already credited), none new.
+  Crypto: BTC 52430 < 50-day 70738, ETH 1588 < 50-day 2034: stay out. No empty slots, no refill.
+
 ## Scheduled check-ins
 
 All New York time, Monday to Friday, into this chat. Delete all of them after the final report.
