@@ -138,3 +138,7 @@ claude plugin test plugins/model-router
 ```
 
 `claude plugin validate .` checks the marketplace file.
+
+## Crypto assistant (separate project)
+
+`crypto-assistant/` is a BTC / ETH / SOL morning-report and trade-proposal assistant for Binance Spot. It runs locally in Claude Code; Claude proposes and the owner approves each order in their own terminal. It starts on the Binance testnet. See [crypto-assistant/README.md](crypto-assistant/README.md) and the plain-language [setup guide](crypto-assistant/SETUP-FOR-DAD.md).

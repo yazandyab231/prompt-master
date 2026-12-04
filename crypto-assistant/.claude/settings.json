@@ -1,0 +1,40 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(*assistant.py approve*)",
+      "Bash(*assistant.py setup-keys*)",
+      "Bash(*assistant.py go-live*)",
+      "Bash(*CLAUDECODE*)",
+      "Bash(*CLAUDE_CODE_*)",
+      "Bash(*/api/v3/order*)",
+      "Bash(*keys-testnet*)",
+      "Bash(*keys-live*)",
+      "Read(~/.crypto-assistant/keys-*.json)",
+      "Edit(~/.crypto-assistant/**)",
+      "Edit(assistant.py)",
+      "Edit(CLAUDE.md)",
+      "Edit(.claude/**)",
+      "Edit(./.claude/**)"
+    ],
+    "allow": [
+      "Bash(python3 assistant.py check*)",
+      "Bash(python3 assistant.py market*)",
+      "Bash(python3 assistant.py report*)",
+      "Bash(python3 assistant.py status*)",
+      "Bash(python3 assistant.py journal*)",
+      "Bash(python3 assistant.py pending*)",
+      "Bash(python3 assistant.py propose *)",
+      "Bash(python3 assistant.py withdraw *)",
+      "Bash(py assistant.py check*)",
+      "Bash(py assistant.py market*)",
+      "Bash(py assistant.py report*)",
+      "Bash(py assistant.py status*)",
+      "Bash(py assistant.py journal*)",
+      "Bash(py assistant.py pending*)",
+      "Bash(py assistant.py propose *)",
+      "Bash(py assistant.py withdraw *)",
+      "WebSearch"
+    ],
+    "disableBypassPermissionsMode": "disable"
+  }
+}
