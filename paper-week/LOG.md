@@ -397,6 +397,16 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
   (+5.45%), +$66.74 today. SPY 727.12 (-1.6% today): bench $4801.89; AHEAD $470.43. SPY below its 200-day (734.64), info only (guard off).
 - 15:51 CLOSE: all 6 stops OPEN, nothing sold.
 
+### Weekly report 3 (Mon 11-30 to Fri 12-04, at the Fri close)
+
+- Account $5254.00 (+$254.00, +5.1% vs $5,000): cash $686.01 + ERAS 50 x 19.10, ECO 8 x 80.22, RXO 26 x 29.54, SLS 53 x 18.08, SN 3 x 262.71, OKTA 2 x 228.41.
+- SPY benchmark: 728.08 (-3.8% since 757.12 on 11-12) → $4808.24. Account AHEAD by $445.76 (it was ahead $164.75 at last week's close).
+- This week: account +$279.42 (+5.6%) vs SPY -$1.59 (0.0%). We won the week by $281.
+- Holdings since entry: SLS +31.7%, ERAS +29.0%, SN +17.5%, RXO +4.0%, ECO +0.3% (with the dividend), OKTA -2.0%.
+  Stops hit: VSXY Thu 12-03 at 75.74 (-$132.58, gapped down after earnings). Refill: OKTA 2 @ 233.02 (12-03 09:53).
+- This week by stock: SLS +$234, ERAS +$112, SN +$77, RXO +$2, ECO -$7, OKTA -$9, VSXY -$129.
+- Lesson: two small, jumpy biotechs (SLS, ERAS) made $346, more than the whole week's gain; the lead is concentrated, not proven skill. One week left.
+
 ## Scheduled check-ins
 
 All New York time, Monday to Friday, into this chat. Delete all of them after the final report.
