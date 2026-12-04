@@ -388,6 +388,8 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
   (not a sell trigger: hold); OKTA post-earnings and opinion pieces, plus macro (tech futures weak on OpenAI news): hold.
   Nothing material (no deal, halt, fraud, bankruptcy). Dividends: only ECO $7.00 (already credited), none new.
   Crypto: BTC 52430 < 50-day 70738, ETH 1588 < 50-day 2034: stay out. No empty slots, no refill.
+- 09:52 ENTRIES: watcher running; all 6 stops OPEN (ERAS 19.00, ECO 80.29, RXO 29.63, SLS 17.72, SN 261.00,
+  OKTA 234.97). Nothing planned, nothing bought.
 
 ## Scheduled check-ins
 
