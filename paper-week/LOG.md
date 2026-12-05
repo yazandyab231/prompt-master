@@ -406,6 +406,7 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
   Stops hit: VSXY Thu 12-03 at 75.74 (-$132.58, gapped down after earnings). Refill: OKTA 2 @ 233.02 (12-03 09:53).
 - This week by stock: SLS +$234, ERAS +$112, SN +$77, RXO +$2, ECO -$7, OKTA -$9, VSXY -$129.
 - Lesson: two small, jumpy biotechs (SLS, ERAS) made $346, more than the whole week's gain; the lead is concentrated, not proven skill. One week left.
+- 20:26 NEWS (after hours): OKTA, Yahoo piece "fair value lift as analysts split on AI outlook". Opinion/recap, not a buyout, halt, fraud or bankruptcy. HOLD.
 
 ## Scheduled check-ins
 
