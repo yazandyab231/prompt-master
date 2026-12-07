@@ -407,6 +407,7 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
 - This week by stock: SLS +$234, ERAS +$112, SN +$77, RXO +$2, ECO -$7, OKTA -$9, VSXY -$129.
 - Lesson: two small, jumpy biotechs (SLS, ERAS) made $346, more than the whole week's gain; the lead is concentrated, not proven skill. One week left.
 - 20:26 NEWS (after hours): OKTA, Yahoo piece "fair value lift as analysts split on AI outlook". Opinion/recap, not a buyout, halt, fraud or bankruptcy. HOLD.
+- Sun 12-06 23:16 NEWS: SLS, Stocktwits/Yahoo RSS "extends 6-day rally overnight; traders await ASH leukemia trial update; CEO addresses insider sales". Not a buyout, halt, fraud or bankruptcy. HOLD. Risk noted: a trial update at ASH can swing a small biotech hard either way; the -20% stop (10.98) stays.
 
 ## Scheduled check-ins
 
