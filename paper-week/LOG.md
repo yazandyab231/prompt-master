@@ -409,6 +409,10 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
 - 20:26 NEWS (after hours): OKTA, Yahoo piece "fair value lift as analysts split on AI outlook". Opinion/recap, not a buyout, halt, fraud or bankruptcy. HOLD.
 - Sun 12-06 23:16 NEWS: SLS, Stocktwits/Yahoo RSS "extends 6-day rally overnight; traders await ASH leukemia trial update; CEO addresses insider sales". Not a buyout, halt, fraud or bankruptcy. HOLD. Risk noted: a trial update at ASH can swing a small biotech hard either way; the -20% stop (10.98) stays.
 
+## Mon 2026-12-07
+
+- 08:44 PRE-MARKET: watcher running (restarted after a container restart at 03:39). All 6 stops OPEN (nearest: OKTA 228.41 vs stop 186.41, 18% room). Fri closes: ERAS 19.10, ECO 80.22, RXO 29.54, SLS 18.08, SN 262.71, OKTA 228.41, SPY 728.08. Account at the Fri close $5254.00 (+5.1%) vs bench $4808.24; AHEAD $445.76. Pre-market: ERAS 18.61 (-2.6%), ECO 81.50 (+1.6%), RXO 29.50, SLS 18.20 (+0.7%), SN 264.00 (+0.5%), OKTA 228.49 (flat), SPY 724.80 (-0.5%). Weekend news: OKTA analyst-split piece (Fri 20:10) and Trefis opinion piece (07:34); SLS 'awaits ASH leukemia update, CEO addresses insider sales' (Sun 23:11) and 'to present at the J.P. Morgan Healthcare Conference' (08:35). None is a buyout, halt, fraud or bankruptcy: HOLD all. Dividends: none new (ECO's 11-20 $7.00 already credited). Crypto: BTC 46,694 vs 50d 68,421, ETH 1,455 vs 50d 1,970, both BELOW: stay out. No empty slot (6/6 held, cash $686.01): no refill. SPY below its 200-day (734.65), info only (guard off). Last week of the month: everything is sold at the Fri 12-11 close.
+
 ## Scheduled check-ins
 
 All New York time, Monday to Friday, into this chat. Delete all of them after the final report.
