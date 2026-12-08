@@ -418,6 +418,10 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
   Bench 6.6040 x SPY 719.95 = $4754.55; AHEAD $421.93 (Fri $445.76). SPY below its 200-day (734.80), info only (guard off).
 - Tue 12-08 02:50 NEWS: SLS, Stocktwits/Yahoo RSS "climbs overnight: Sellas has reportedly settled on a leukemia vaccine price before filing for FDA approval". This is good news, but 'reportedly' means it is not confirmed by the company. It is not a buyout, halt, fraud or bankruptcy, so HOLD. The -20% stop (10.98) stays.
 
+## Tue 2026-12-08
+
+- 08:44 PRE-MARKET: watcher running. All 6 stops OPEN (nearest: OKTA 208.74 vs stop 186.41, 11% room). Mon closes: ERAS 18.79, ECO 84.42, RXO 29.55, SLS 17.27, SN 264.23, OKTA 208.74, SPY 721.14. Account at the Mon close $5194.65 (+3.9%), -$59.35 on Mon, vs bench $4762.41; AHEAD $432.24. Pre-market: ERAS 18.95 (+0.9%), ECO 84.77 (+0.4%), RXO no quote, SLS 17.36 (+0.5%), SN 264.00 (-0.1%), OKTA 211.58 (+1.4%), SPY 723.05 (+0.3%). Overnight news (news_feed.log + news check): SLS 'reportedly settled on a leukemia vaccine price' (02:35, not confirmed by the company, logged 02:50); OKTA 'Barndoor adopts Cross App Access on the Okta Integration Network' (07:00, small partner item) and a macro futures piece (08:05); RXO freight-sector valuation piece (Mon 16:31). None is a buyout, halt, fraud or bankruptcy: HOLD all. Dividends: none new (ECO's 11-20 $7.00 already credited). Crypto: BTC 47,672 vs 50d 67,752, ETH 1,447 vs 50d 1,951, both BELOW: stay out. No empty slot (6/6 held, cash $686.01): no refill. SPY below its 200-day (734.81), info only (guard off).
+
 ## Scheduled check-ins
 
 All New York time, Monday to Friday, into this chat. Delete all of them after the final report.
