@@ -424,6 +424,8 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
 - 09:51 MOVE: OKTA +10.0% (229.62 vs Mon 208.74), now -1.5% since buy. Mostly a sector bounce that undoes Monday's drop: CRWD +6.9%, ZS +6.6%, NET +6.0%, PANW +4.9%, SPY +0.6%. Headlines: 'Why Okta is a trending stock' (Zacks, 09:06) and 'New products, agentic security and sales momentum drive the rally' (09:47), both opinion pieces. Not a buyout, halt, fraud or bankruptcy: HOLD.
 - 09:52 ENTRIES: none planned (no empty slot, crypto below 50d). Watcher running. All 6 stops OPEN. ERAS 18.10, ECO 83.63, RXO 29.52, SLS 16.86, SN 261.94, OKTA 229.92. Account $5166.81 (-$27.84 today) vs bench $4792.42 (SPY 725.69); AHEAD $374.39.
 - 10:48 MOVE: ERAS -8.2% (17.24 vs Mon 18.79), still +16.4% since buy. No ERAS news in the last 48h. Biotech is weak today (XBI -2.1%, IBB -0.8%, SLS -4.3%), so this looks like profit-taking after a big run (it was 19.10 on Fri). Not a buyout, halt, fraud or bankruptcy: HOLD. Stop 11.84 is 31% below.
+- 15:33 DAILY SUMMARY: all 6 stops OPEN. ERAS 17.52 (+18.3%), ECO 86.70 (+7.7% with the dividend), RXO 29.42 (+3.6%), SLS 16.87 (+22.9%), SN 255.60 (+14.3%), OKTA 222.16 (-4.7%). Cash 686.01. Account $5125.63 (+2.5% vs $5,000), -$69.02 today (vs Mon close $5194.65).
+  Bench 6.6040 x SPY 724.96 = $4787.64; AHEAD $337.99 (Mon close $432.24). SPY below its 200-day (735.02), info only (guard off).
 
 ## Scheduled check-ins
 
