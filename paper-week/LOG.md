@@ -416,6 +416,7 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
 - 10:53 MOVE: OKTA -8.3% (209.48 vs Fri 228.41). Sector-wide, not company news: CRWD -7.5%, ZS -7.1%, NET -4.0%, PANW -3.4%; Yahoo headline 10:28 "Cybersecurity stocks fall amid questions over encryption budget boost". No OKTA-specific item besides a Trefis opinion piece. Not a buyout, halt, fraud or bankruptcy: HOLD. Stop 186.41 is 11% below (loss at stop -$93.22 on 2 shares).
 - 15:33 DAILY SUMMARY: all 6 stops OPEN. ERAS 18.53 (+25.1%), ECO 83.98 (+4.6% with the dividend), RXO 29.66 (+4.5%), SLS 17.27 (+25.8%), SN 264.20 (+18.1%), OKTA 206.47 (-11.4%). Cash 686.01. Account $5176.48 (+3.5% vs $5,000), -$77.52 today (vs Fri close $5254.00).
   Bench 6.6040 x SPY 719.95 = $4754.55; AHEAD $421.93 (Fri $445.76). SPY below its 200-day (734.80), info only (guard off).
+- Tue 12-08 02:50 NEWS: SLS, Stocktwits/Yahoo RSS "climbs overnight: Sellas has reportedly settled on a leukemia vaccine price before filing for FDA approval". This is good news, but 'reportedly' means it is not confirmed by the company. It is not a buyout, halt, fraud or bankruptcy, so HOLD. The -20% stop (10.98) stays.
 
 ## Scheduled check-ins
 
