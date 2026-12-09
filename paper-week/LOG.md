@@ -432,6 +432,8 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
 - 08:44 PRE-MARKET: Tue closes ERAS 17.23, ECO 87.00, RXO 29.48, SLS 16.70, SN 254.95, OKTA 223.47, SPY 724.36. Account at the Tue close $5106.88 (-87.77 on Tue); bench 6.6040 x 724.36 = $4783.67; AHEAD $323.21. All 6 stops OPEN (big cushions). News: RXO named a Gartner 4PL leader, SN adds HSA/FSA payments via Truemed, OKTA AI-agent identity articles, one macro Fed headline; nothing that triggers a sell. Hold all. No new dividends (ECO 11-20 $7.00 already in cash). Pre-market: OKTA 218.78 (-2.1%), others within 1%. Crypto: BTC 49,712 vs 50d 67,080; ETH 1,477 vs 1,931, both below, stay out. No empty slot, no refill. SPY 200d 735.02.
 - 09:52 ENTRIES: none planned (no empty slot). All 6 stops OPEN. Account $5206.20 (+$99.55 today); bench 6.6040 x 726.32 = $4796.62; AHEAD $409.58. ERAS 18.05 (+4.7% today), SLS 17.68 (+5.9%), OKTA 219.71 (-1.7%).
 - 10:18 MOVE: SLS +9.2% (18.23), no new headline in 24h; biotech up too (XBI +2.2%, IBB +1.1%). HOLD. Stop 10.98.
+- 15:33 DAILY SUMMARY: ERAS 18.00 (+21.5% since buy), ECO 85.67 (+6.5%), RXO 29.42 (+3.6%), SLS 17.61 (+28.3%), SN 248.26 (+11.0%), OKTA 209.73 (-10.0%). Cash 686.01. Account $5133.89 (+2.7% vs $5,000), +$27.01 today. All stops OPEN.
+- Bench 6.6040 x SPY 717.55 = $4738.67; AHEAD $395.23 (Tue close $323.21). SPY below its 200-day (735.17), info only (guard off).
 
 ## Scheduled check-ins
 
