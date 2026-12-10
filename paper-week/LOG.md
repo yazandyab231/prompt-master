@@ -434,6 +434,7 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
 - 10:18 MOVE: SLS +9.2% (18.23), no new headline in 24h; biotech up too (XBI +2.2%, IBB +1.1%). HOLD. Stop 10.98.
 - 15:33 DAILY SUMMARY: ERAS 18.00 (+21.5% since buy), ECO 85.67 (+6.5%), RXO 29.42 (+3.6%), SLS 17.61 (+28.3%), SN 248.26 (+11.0%), OKTA 209.73 (-10.0%). Cash 686.01. Account $5133.89 (+2.7% vs $5,000), +$27.01 today. All stops OPEN.
 - Bench 6.6040 x SPY 717.55 = $4738.67; AHEAD $395.23 (Tue close $323.21). SPY below its 200-day (735.17), info only (guard off).
+- Thu 12-10 00:27 NEWS: SLS, Stocktwits/Yahoo RSS 'snaps 2-day losing streak: short interest hit 2026 low after Sellas' leukemia vaccine trial win'. Commentary on known news, not a sell trigger (no buyout/halt/fraud/bankruptcy/delisting). HOLD. Stop 10.98.
 
 ## Scheduled check-ins
 
