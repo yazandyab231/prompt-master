@@ -440,6 +440,8 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
 
 - 08:44 PRE-MARKET: Wed closes ERAS 18.02, ECO 86.13, RXO 29.52, SLS 17.62, SN 248.93, OKTA 208.56, SPY 724.75 (SPY rallied late after the 15:33 summary). Account at the Wed close $5141.34 (+34.46 on Wed); bench 6.6040 x 724.75 = $4786.25; AHEAD $355.09. All 6 stops OPEN. News: SLS short-interest/trial article (already logged), a Varonis/Proofpoint deal headline tagged under OKTA (not about OKTA); nothing that triggers a sell. Hold all. No new dividends. Pre-market: SPY 718.55 (-0.9%), OKTA 211.00 (+1.2%), ECO 87.10 (+1.1%), ERAS 17.75 (-1.5%). Crypto: BTC 48,065 vs 50d 66,375; ETH 1,470 vs 1,912, both below, stay out. No empty slot, no refill. SPY 200d 735.21. Tomorrow 15:51: sell everything (end of the paper month).
 - 09:52 ENTRIES: none planned (no empty slot). All 6 stops OPEN. Account $5141.24 (-$0.80 today); bench 6.6040 x 723.51 = $4778.06; AHEAD $363.18. OKTA 205.59 (-11.8% since buy) is the weakest; its stop 186.41 is 9% below.
+- 15:33 DAILY SUMMARY: ERAS 18.43 (+24.4% since buy), ECO 85.58 (+6.4%), RXO 29.11 (+2.5%), SLS 16.96 (+23.5%), SN 246.23 (+10.1%), OKTA 195.19 (-16.2%, stop 186.41 is 4.5% below). Cash 686.01. Account $5076.91 (+1.5% vs $5,000), -$64.43 today. All stops OPEN.
+- Bench 6.6040 x SPY 706.03 (-2.6% today) = $4662.64; AHEAD $414.27 at 15:33 (Wed close $355.09; the last 27 minutes can move this). SPY below its 200-day (735.27), info only (guard off).
 
 ## Scheduled check-ins
 
