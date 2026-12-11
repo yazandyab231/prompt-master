@@ -464,6 +464,17 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
 - 15:33 DAILY SUMMARY: all 6 stops OPEN. ERAS 17.86 (+20.6%), ECO 80.15 (+0.2% incl. $7 div), RXO 29.27 (+3.1%),
   SLS 16.20 (+18.0%), SN 239.04 (+6.9%), OKTA 195.78 (-16.0%). Account $4948.53 (-1.0% vs $5,000), -$130.64 today.
   Bench 6.6040 x SPY 706.95 = $4668.70 (-6.6%). AHEAD $279.83. SPY 200d 735.35, info only. Sell-all at 15:51.
+- 15:51 SELL EVERYTHING (last day). Stops all OPEN before the sale. Sold at the live price (ticket.py fill):
+  | sym | qty | entry | exit | P&L |
+  |---|---|---|---|---|
+  | ERAS | 50 | 14.81 | 17.95 | +157.00 |
+  | ECO | 8 | 86.99 | 79.35 | -61.12 (+56.00 dividend, already in cash = -5.12) |
+  | RXO | 26 | 28.40 | 29.31 | +23.66 |
+  | SLS | 53 | 13.73 | 16.41 | +142.04 |
+  | SN | 3 | 223.63 | 240.71 | +51.24 |
+  | OKTA | 2 | 233.02 | 195.34 | -75.36 |
+  Price P&L on these lots +$237.46. Cash $4,962.91 = -$37.09 (-0.74%) vs $5,000. No positions left.
+  Bench at 15:51: 6.6040 x SPY 705.66 = $4,660.18 (-6.8%). AHEAD $302.73. Final report at 16:12 (uses SPY's official close).
 
 ## Scheduled check-ins
 

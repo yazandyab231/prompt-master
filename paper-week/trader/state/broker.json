@@ -159,6 +159,66 @@
       "qty": "2",
       "price": 233.02,
       "plain": "BUY 2 OKTA at 233.02"
+    },
+    {
+      "at": "2026-12-11T15:51:34-05:00",
+      "date": "2026-12-11",
+      "status": "filled",
+      "symbol": "ERAS",
+      "side": "sell",
+      "qty": "50",
+      "price": 17.95,
+      "plain": "SELL 50 ERAS at 17.95"
+    },
+    {
+      "at": "2026-12-11T15:51:34-05:00",
+      "date": "2026-12-11",
+      "status": "filled",
+      "symbol": "ECO",
+      "side": "sell",
+      "qty": "8",
+      "price": 79.35,
+      "plain": "SELL 8 ECO at 79.35"
+    },
+    {
+      "at": "2026-12-11T15:51:34-05:00",
+      "date": "2026-12-11",
+      "status": "filled",
+      "symbol": "RXO",
+      "side": "sell",
+      "qty": "26",
+      "price": 29.31,
+      "plain": "SELL 26 RXO at 29.31"
+    },
+    {
+      "at": "2026-12-11T15:51:35-05:00",
+      "date": "2026-12-11",
+      "status": "filled",
+      "symbol": "SLS",
+      "side": "sell",
+      "qty": "53",
+      "price": 16.41,
+      "plain": "SELL 53 SLS at 16.41"
+    },
+    {
+      "at": "2026-12-11T15:51:35-05:00",
+      "date": "2026-12-11",
+      "status": "filled",
+      "symbol": "SN",
+      "side": "sell",
+      "qty": "3",
+      "price": 240.71,
+      "plain": "SELL 3 SN at 240.71"
+    },
+    {
+      "at": "2026-12-11T15:51:35-05:00",
+      "date": "2026-12-11",
+      "status": "filled",
+      "symbol": "OKTA",
+      "side": "sell",
+      "qty": "2",
+      "price": 195.34,
+      "plain": "SELL 2 OKTA at 195.34"
     }
   ]
 }
