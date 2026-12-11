@@ -443,6 +443,19 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
 - 15:33 DAILY SUMMARY: ERAS 18.43 (+24.4% since buy), ECO 85.58 (+6.4%), RXO 29.11 (+2.5%), SLS 16.96 (+23.5%), SN 246.23 (+10.1%), OKTA 195.19 (-16.2%, stop 186.41 is 4.5% below). Cash 686.01. Account $5076.91 (+1.5% vs $5,000), -$64.43 today. All stops OPEN.
 - Bench 6.6040 x SPY 706.03 (-2.6% today) = $4662.64; AHEAD $414.27 at 15:33 (Wed close $355.09; the last 27 minutes can move this). SPY below its 200-day (735.27), info only (guard off).
 
+## Fri 2026-12-11 (last day)
+
+- 08:44 PRE-MARKET. Thu official closes: ERAS 18.66, ECO 85.57, RXO 28.99, SLS 16.77, SN 246.83, OKTA 196.28, SPY 703.50.
+  Account at the Thu close $5079.17 (-62.17 vs Wed). Bench 6.6040 x 703.50 = $4645.91. AHEAD $433.26.
+  (Thu 15:33 said $414.27 ahead; SPY fell further into the close, so the lead grew.)
+  Stops: all OPEN. OKTA 196.28 vs stop 186.41 (5.0% above).
+  News since Thu: only sector commentary on OKTA (Jefferies 2027 cybersecurity outlook, "tech stocks buck the AI meltdown",
+  Palo Alto CEO on threats). No deal, halt, fraud, bankruptcy or delisting news. HOLD all.
+  ECO quoted 82.02 early (-4.8% vs Wed close), but tanker peers and oil move the same way (FRO -6.4%, DHT -4.8%,
+  TNK -3.6%, XLE -4.6%, USO -5.3%): sector/oil move, not ECO news. HOLD.
+  Crypto: BTC 46,674 vs 50d 65,658; ETH 1,447 vs 1,892. Stay out. SPY 200d 735.26, info only.
+  Plan: hold to 15:51 ET, then sell everything at the live price.
+
 ## Scheduled check-ins
 
 All New York time, Monday to Friday, into this chat. Delete all of them after the final report.
