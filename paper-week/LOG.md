@@ -460,6 +460,10 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
   Bench 6.6040 x SPY 704.12 = $4650.01. AHEAD $382.03.
 - 13:18 NEWS: SN "CEO sold $190M of stock in 3 days" (247wallst). Insider selling, not a buyout, halt, fraud,
   bankruptcy or delisting. SN 243.55 (-1.3%) while XLY +1.4%, SPY +0.9%: a small lag, no panic. HOLD to the 15:51 sell-all.
+- ~14:15 the cloud machine was replaced (new container). Branch and pushed history intact, plugin present; watcher restarted 14:17.
+- 15:33 DAILY SUMMARY: all 6 stops OPEN. ERAS 17.86 (+20.6%), ECO 80.15 (+0.2% incl. $7 div), RXO 29.27 (+3.1%),
+  SLS 16.20 (+18.0%), SN 239.04 (+6.9%), OKTA 195.78 (-16.0%). Account $4948.53 (-1.0% vs $5,000), -$130.64 today.
+  Bench 6.6040 x SPY 706.95 = $4668.70 (-6.6%). AHEAD $279.83. SPY 200d 735.35, info only. Sell-all at 15:51.
 
 ## Scheduled check-ins
 
