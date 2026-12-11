@@ -458,6 +458,8 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
 - 09:52 ENTRIES: none (all 6 slots full, last day). Stops all OPEN; OKTA 193.87 vs stop 186.41 (3.8% above).
   Live: ERAS 18.86, ECO 80.95, RXO 29.21, SLS 16.61, SN 242.54, OKTA 193.87. Account $5032.04 (-47.13 today).
   Bench 6.6040 x SPY 704.12 = $4650.01. AHEAD $382.03.
+- 13:18 NEWS: SN "CEO sold $190M of stock in 3 days" (247wallst). Insider selling, not a buyout, halt, fraud,
+  bankruptcy or delisting. SN 243.55 (-1.3%) while XLY +1.4%, SPY +0.9%: a small lag, no panic. HOLD to the 15:51 sell-all.
 
 ## Scheduled check-ins
 
