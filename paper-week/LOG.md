@@ -525,6 +525,11 @@ VSXY was held through its earnings report (a known gap risk); the OKTA refill fe
 Honest read: one month and 11 trades prove nothing. The lead over SPY rests on two small, jumpy biotechs and on
 week 1's cash, and that is close to luck. Do not put real money on this result alone.
 
+Wrap-up (16:15 ET): news watcher stopped (no process left). Scheduled tasks: DELETED 01QYVfcb (09:52), 01H8KZFj (:17),
+01Mm6LMT (15:33), 016bKygZ (final report), 011HsZPU (owner reminder: it never ran, the server stopped it for lack of
+usage credits). PAUSED (enabled=false; deletion was not allowed here): 01SE34e5 (08:44), 01CXu5vw (:47),
+01SvFUKh (15:51), 01VsikGP (weekly). A paused task never fires; the owner can delete them in the scheduled-tasks list.
+
 ## Scheduled check-ins
 
 All New York time, Monday to Friday, into this chat. Delete all of them after the final report.
