@@ -476,6 +476,55 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
   Price P&L on these lots +$237.46. Cash $4,962.91 = -$37.09 (-0.74%) vs $5,000. No positions left.
   Bench at 15:51: 6.6040 x SPY 705.66 = $4,660.18 (-6.8%). AHEAD $302.73. Final report at 16:12 (uses SPY's official close).
 
+## FINAL REPORT (Thu 11-12 to Fri 12-11, pretend $5,000)
+
+**Result: $4,962.91 cash, -$37.09 (-0.74%). SPY: 6.6040 x 705.36 (official 12-11 close) = $4,658.20, -$341.80 (-6.84%).
+We beat SPY by $304.71, but we did not make money.** (Bitcoin for comparison: 71,343 on 11-12 → 46,701 at 16:13 ET 12-11,
+-34.5%, so $5,000 → about $3,273.)
+
+Every trade (all fills recorded with ticket.py; pretend money):
+| # | sym | qty | buy (date) | sell (date) | why sold | P&L |
+|---|---|---|---|---|---|---|
+| 1 | JNJ | 13 | 286.01 (11-12) | 283.74 (11-12) | day-trade stop (v1) | -29.51 |
+| 2 | MRNA | 3 | 230.72 (11-13) | 206.28 (11-17) | crash guard | -73.32 |
+| 3 | AMD | 1 | 537.26 (11-13) | 490.72 (11-17) | crash guard | -46.54 |
+| 4 | VSXY | 6 | 106.86 (11-13) | 98.76 (11-17) | crash guard | -48.60 |
+| 5 | VSXY | 7 | 94.68 (11-23) | 75.74 (12-03) | -20% stop (earnings gap) | -132.58 |
+| 6 | ERAS | 50 | 14.81 (11-13) | 17.95 (12-11) | end of test | +157.00 |
+| 7 | ECO | 8 | 86.99 (11-13) | 79.35 (12-11) | end of test | -61.12 (+56.00 dividend = -5.12) |
+| 8 | RXO | 26 | 28.40 (11-13) | 29.31 (12-11) | end of test | +23.66 |
+| 9 | SLS | 53 | 13.73 (11-23) | 16.41 (12-11) | end of test | +142.04 |
+| 10 | SN | 3 | 223.63 (11-23) | 240.71 (12-11) | end of test | +51.24 |
+| 11 | OKTA | 2 | 233.02 (12-03) | 195.34 (12-11) | end of test | -75.36 |
+Total -$37.09. 4 winners, 7 losers. Two biotechs (ERAS + SLS) made +$299; everything else lost -$336.
+
+By week (account vs the SPY benchmark, at each Friday close):
+| week | account | SPY bench | winner |
+|---|---|---|---|
+| 1 (11-12 to 11-20) | $4,721.11 (-278.89) | $4,555.51 (-444.49) | us, by $166 (we lost less) |
+| 2 (11-23 to 11-27) | $4,974.58 (+253.47) | $4,809.83 (+254.32) | tie (SPY by $0.85) |
+| 3 (11-30 to 12-04) | $5,254.00 (+279.42) | $4,808.24 (-1.59) | us, by $281 |
+| 4 (12-07 to 12-11) | $4,962.91 (-291.09) | $4,658.20 (-150.04) | SPY, by $141 |
+Peak: $5,254 (+5.1%, 12-04). The last week gave back all of that gain.
+
+Rule changes and why:
+- v1 day trades (11-12): one JNJ trade, stopped out (-$29.51). Its backtest edge was barely positive.
+- v2 swing setups (11-13, owner: "any rule, just make money"): retired the same night, before any trade. A 5-year study
+  of 1,293 stocks found the chart setups and the per-stock "proof" did not beat SPY (research/FINDINGS.md).
+- v3 12-1 momentum (from 11-13): 6 equal slots, hold to 12-11, -20% disaster stop. The only strategy in the study
+  that beat SPY in both halves of 5 years.
+- Crash guard (owner asked for a fix, 11-13): sold the 3 worst on 11-17 when SPY dipped under its 200-day; SPY closed
+  back above it that same day (a whipsaw). Owner turned it off on 11-23 ("the guard is off"); the stops stayed.
+- News watcher (owner asked for minute-by-minute news, 11-17): sell only on a buyout, halt, fraud, bankruptcy or
+  delisting. None happened, so it never sold anything. It did stop us selling on noise (SN CEO stock sale, OKTA notes).
+
+What worked: momentum found two big winners (ERAS +21%, SLS +20%); holding through headline noise; the -20% stops
+capped VSXY's earnings crash; being partly in cash during week 1 lost less than SPY.
+What didn't: we still lost money; 7 of 11 trades lost; the guard sold near a low and then sat out the rebound;
+VSXY was held through its earnings report (a known gap risk); the OKTA refill fell 16%.
+Honest read: one month and 11 trades prove nothing. The lead over SPY rests on two small, jumpy biotechs and on
+week 1's cash, and that is close to luck. Do not put real money on this result alone.
+
 ## Scheduled check-ins
 
 All New York time, Monday to Friday, into this chat. Delete all of them after the final report.
