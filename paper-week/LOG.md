@@ -455,6 +455,9 @@ TTWO put on watch (owner's idea, GTA VI launches 11-19): buy only on a setup tha
   TNK -3.6%, XLE -4.6%, USO -5.3%): sector/oil move, not ECO news. HOLD.
   Crypto: BTC 46,674 vs 50d 65,658; ETH 1,447 vs 1,892. Stay out. SPY 200d 735.26, info only.
   Plan: hold to 15:51 ET, then sell everything at the live price.
+- 09:52 ENTRIES: none (all 6 slots full, last day). Stops all OPEN; OKTA 193.87 vs stop 186.41 (3.8% above).
+  Live: ERAS 18.86, ECO 80.95, RXO 29.21, SLS 16.61, SN 242.54, OKTA 193.87. Account $5032.04 (-47.13 today).
+  Bench 6.6040 x SPY 704.12 = $4650.01. AHEAD $382.03.
 
 ## Scheduled check-ins
 
