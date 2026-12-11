@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>فجر | قائمة الطلبات</title>
+<meta name="description" content="Fajr: a demo digital menu for a fictional specialty café in Riyadh. Sample content only.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F4EDE3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1C140F" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="menu.json" as="fetch" type="application/json" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600&family=IBM+Plex+Sans:wght@400;600&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="styles.css">
+<script>
+  // Set language before first paint so the page never flashes the wrong direction.
+  try {
+    if (localStorage.getItem('fajr-lang') === 'en') {
+      document.documentElement.lang = 'en';
+      document.documentElement.dir = 'ltr';
+    }
+  } catch (e) {}
+</script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#menu" data-i18n="skip">انتقل إلى القائمة</a>
+
+<header class="topbar">
+  <div class="topbar__row">
+    <a class="wordmark" href="#top" aria-label="فجر" data-i18n-label="home">
+      <svg class="wordmark__sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16a8 8 0 0 1 16 0" /><path d="M1.5 19.5h21" /></svg>
+      <span class="wordmark__text" data-i18n="cafeName">فجر</span>
+    </a>
+    <div class="topbar__actions">
+      <button class="iconbtn" id="searchToggle" type="button" aria-expanded="false" aria-controls="searchBar" aria-label="بحث" data-i18n-label="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5" /></svg>
+      </button>
+      <button class="langbtn" id="langToggle" type="button" lang="en" aria-label="Switch to English">EN</button>
+    </div>
+  </div>
+  <div class="searchbar" id="searchBar" hidden>
+    <label class="visually-hidden" for="searchInput" data-i18n="searchLabel">ابحث في القائمة</label>
+    <input id="searchInput" type="search" dir="auto" autocomplete="off" enterkeyhint="search" placeholder="ابحث عن مشروب أو حلى" data-i18n-placeholder="searchPlaceholder">
+    <button class="iconbtn" id="searchClose" type="button" aria-label="إغلاق البحث" data-i18n-label="searchClose">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg>
+    </button>
+  </div>
+  <nav class="chips" id="chips" aria-label="الأقسام" data-i18n-label="sections"></nav>
+</header>
+
+<main id="top">
+  <section class="hero" id="hero" aria-labelledby="heroTitle">
+    <img class="hero__img" id="heroImg" alt="" width="960" height="540" fetchpriority="high" decoding="async">
+    <div class="hero__text">
+      <h1 id="heroTitle" class="hero__title" data-i18n="cafeName">فجر</h1>
+      <p class="hero__tagline" id="heroTagline"></p>
+      <p class="hero__hours" id="heroHours"></p>
+    </div>
+  </section>
+
+  <section class="picks" id="picks" aria-labelledby="picksTitle">
+    <h2 class="section-title" id="picksTitle" data-i18n="picks">اختيارات فجر</h2>
+    <div class="picks__row" id="picksRow"></div>
+  </section>
+
+  <div id="menu" tabindex="-1">
+    <p class="status" id="status" role="status" aria-live="polite"></p>
+  </div>
+  <noscript><p class="status">This menu needs JavaScript. / تحتاج هذه القائمة إلى تفعيل جافاسكربت.</p></noscript>
+</main>
+
+<footer class="footer" id="footer" hidden>
+  <p class="footer__hours" id="footerHours"></p>
+  <div class="footer__links" id="footerLinks"></div>
+  <p class="footer__demo" data-i18n="demo">قائمة تجريبية، محتوى للعرض فقط</p>
+</footer>
+</body>
+</html>

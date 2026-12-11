@@ -1,0 +1,20 @@
+# Static site: no build step. Publish this folder as-is.
+[build]
+  publish = "."
+
+# menu.json must never be served stale, so price edits show up on the next load.
+[[headers]]
+  for = "/menu.json"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

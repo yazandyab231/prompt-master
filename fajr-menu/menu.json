@@ -1,0 +1,106 @@
+{
+  "cafe": {
+    "name_ar": "فجر",
+    "name_en": "Fajr",
+    "tagline_ar": "قهوة مختصة وحلى، من الصباح للمساء",
+    "tagline_en": "Specialty coffee and desserts, morning to night",
+    "hero_image": "images/hero.webp",
+    "hero_alt_ar": "كوب قهوة على البار في ضوء الصباح",
+    "hero_alt_en": "A cup of coffee on the counter in morning light",
+    "currency_ar": "ر.س",
+    "currency_en": "SAR",
+    "timezone": "Asia/Riyadh",
+    "hours": {
+      "default": { "open": "06:00", "close": "00:00" },
+      "fri": { "open": "13:00", "close": "01:00" }
+    },
+    "location_ar": "الرياض",
+    "location_en": "Riyadh",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Riyadh",
+    "whatsapp": "",
+    "instagram": ""
+  },
+  "categories": [
+    {
+      "id": "espresso",
+      "name_ar": "بار الإسبريسو",
+      "name_en": "Espresso bar",
+      "items": [
+        { "id": "espresso", "name_ar": "إسبريسو", "name_en": "Espresso", "desc_ar": "جرعة مزدوجة من محمصة الأسبوع.", "desc_en": "Double shot of this week's roast.", "price": 13, "calories": 5, "tags": ["hot"], "allergens": [], "signature": false, "image": null, "available": true },
+        { "id": "cortado", "name_ar": "كورتادو", "name_en": "Cortado", "desc_ar": "إسبريسو مزدوج مع كمية مساوية من الحليب المبخر.", "desc_en": "Double espresso with an equal amount of steamed milk.", "price": 16, "calories": 60, "tags": ["hot"], "allergens": ["milk"], "signature": false, "image": null, "available": true },
+        { "id": "flat-white", "name_ar": "فلات وايت", "name_en": "Flat white", "desc_ar": "إسبريسو مزدوج مع حليب مبخر برغوة خفيفة.", "desc_en": "Double espresso with steamed milk and a thin layer of foam.", "price": 18, "calories": 110, "tags": ["hot"], "allergens": ["milk"], "signature": false, "image": null, "available": true },
+        { "id": "cappuccino", "name_ar": "كابتشينو", "name_en": "Cappuccino", "desc_ar": "إسبريسو مع حليب مبخر ورغوة كثيفة.", "desc_en": "Espresso with steamed milk and thick foam.", "price": 18, "calories": 120, "tags": ["hot"], "allergens": ["milk"], "signature": false, "image": null, "available": true },
+        { "id": "latte", "name_ar": "لاتيه", "name_en": "Latte", "desc_ar": "إسبريسو مع حليب مبخر ورغوة خفيفة.", "desc_en": "Espresso with steamed milk and light foam.", "price": 19, "calories": 150, "tags": ["hot"], "allergens": ["milk"], "signature": false, "image": null, "available": true },
+        { "id": "spanish-latte", "name_ar": "سبانش لاتيه", "name_en": "Spanish latte", "desc_ar": "إسبريسو مع حليب مبخر وحليب مكثف محلّى.", "desc_en": "Espresso with steamed milk and sweetened condensed milk.", "price": 21, "calories": 230, "tags": ["hot"], "allergens": ["milk"], "signature": false, "image": null, "available": true }
+      ]
+    },
+    {
+      "id": "iced",
+      "name_ar": "القهوة الباردة",
+      "name_en": "Iced coffee",
+      "items": [
+        { "id": "iced-latte", "name_ar": "آيس لاتيه", "name_en": "Iced latte", "desc_ar": "إسبريسو مزدوج مع حليب بارد وثلج.", "desc_en": "Double espresso with cold milk over ice.", "price": 20, "calories": 140, "tags": ["iced"], "allergens": ["milk"], "signature": false, "image": null, "available": true },
+        { "id": "iced-spanish-latte", "name_ar": "آيس سبانش لاتيه", "name_en": "Iced Spanish latte", "desc_ar": "إسبريسو مع حليب بارد وحليب مكثف محلّى وثلج.", "desc_en": "Espresso with cold milk and sweetened condensed milk over ice.", "price": 22, "calories": 240, "tags": ["iced"], "allergens": ["milk"], "signature": false, "image": null, "available": true },
+        { "id": "iced-v60", "name_ar": "آيس V60", "name_en": "Iced V60", "desc_ar": "قهوة مقطرة يدويًا تُحضّر مباشرة على الثلج.", "desc_en": "Hand-poured filter coffee brewed straight over ice.", "price": 24, "calories": 5, "tags": ["iced"], "allergens": [], "signature": false, "image": null, "available": true,
+          "options": { "label_ar": "اختر البن", "label_en": "Choose the bean", "choices_ar": ["إثيوبيا", "كولومبيا"], "choices_en": ["Ethiopia", "Colombia"] } },
+        { "id": "date-cardamom-iced-latte", "name_ar": "آيس لاتيه تمر وهيل", "name_en": "Date & cardamom iced latte", "desc_ar": "إسبريسو مع حليب بارد ودبس تمر وهيل مطحون.", "desc_en": "Espresso, cold milk, date syrup and ground cardamom.", "price": 25, "calories": 260, "tags": ["new", "iced"], "allergens": ["milk"], "signature": true, "image": "images/date-cardamom-latte.webp", "available": true }
+      ]
+    },
+    {
+      "id": "filter",
+      "name_ar": "القهوة المقطرة",
+      "name_en": "Filter coffee",
+      "items": [
+        { "id": "v60", "name_ar": "V60", "name_en": "V60", "desc_ar": "قهوة مقطرة يدويًا من محصول الموسم.", "desc_en": "Hand-poured filter coffee from a seasonal single origin.", "price": 23, "calories": 5, "tags": ["hot"], "allergens": [], "signature": false, "image": null, "available": true },
+        { "id": "chemex-for-two", "name_ar": "كيمكس لشخصين", "name_en": "Chemex for two", "desc_ar": "إبريق كيمكس يكفي كوبين، من محصول الموسم.", "desc_en": "A Chemex pot for two cups, seasonal single origin.", "price": 38, "calories": 10, "tags": ["hot"], "allergens": [], "signature": false, "image": null, "available": true },
+        { "id": "saudi-coffee-dallah", "name_ar": "دلة قهوة سعودية مع تمر", "name_en": "Saudi coffee pot with dates", "desc_ar": "قهوة سعودية بالهيل والزعفران في دلة، مع صحن تمر.", "desc_en": "Saudi coffee with cardamom and saffron in a dallah, served with dates.", "price": 35, "calories": 90, "tags": ["hot"], "allergens": [], "signature": false, "image": null, "available": true }
+      ]
+    },
+    {
+      "id": "matcha",
+      "name_ar": "ماتشا ومشروبات بدون قهوة",
+      "name_en": "Matcha and no coffee",
+      "items": [
+        { "id": "matcha-latte", "name_ar": "ماتشا لاتيه", "name_en": "Matcha latte", "desc_ar": "ماتشا ياباني مخفوق مع حليب مبخر.", "desc_en": "Whisked Japanese matcha with steamed milk.", "price": 22, "calories": 150, "tags": ["hot"], "allergens": ["milk"], "signature": false, "image": null, "available": true },
+        { "id": "strawberry-cloud-matcha", "name_ar": "ماتشا سحابة الفراولة", "name_en": "Strawberry cloud matcha", "desc_ar": "هريس فراولة وحليب بارد تحت رغوة ماتشا.", "desc_en": "Strawberry purée and cold milk under a matcha foam.", "price": 26, "calories": 220, "tags": ["new", "iced"], "allergens": ["milk"], "signature": true, "image": "images/strawberry-cloud-matcha.webp", "available": true },
+        { "id": "pistachio-latte", "name_ar": "لاتيه بستاشيو", "name_en": "Pistachio latte", "desc_ar": "حليب مبخر مع كريمة الفستق، بدون قهوة.", "desc_en": "Steamed milk with pistachio cream, no coffee.", "price": 24, "calories": 280, "tags": ["hot"], "allergens": ["milk", "nuts"], "signature": false, "image": null, "available": true },
+        { "id": "hot-chocolate", "name_ar": "هوت شوكلت", "name_en": "Hot chocolate", "desc_ar": "شوكولاتة داكنة مذابة في حليب مبخر.", "desc_en": "Melted dark chocolate in steamed milk.", "price": 21, "calories": 300, "tags": ["hot"], "allergens": ["milk"], "signature": false, "image": null, "available": false },
+        { "id": "iced-hibiscus", "name_ar": "كركديه بارد", "name_en": "Iced hibiscus", "desc_ar": "منقوع الكركديه مع قليل من السكر والليمون على الثلج.", "desc_en": "Hibiscus infusion, lightly sweetened, with lemon over ice.", "price": 16, "calories": 70, "tags": ["iced"], "allergens": [], "signature": false, "image": null, "available": true },
+        { "id": "water", "name_ar": "مياه", "name_en": "Water", "desc_ar": "قارورة مياه معدنية 330 مل.", "desc_en": "Bottled mineral water, 330 ml.", "price": 3, "calories": 0, "tags": [], "allergens": [], "signature": false, "image": null, "available": true }
+      ]
+    },
+    {
+      "id": "signature",
+      "name_ar": "مشروبات خاصة",
+      "name_en": "Signature drinks",
+      "items": [
+        { "id": "saffron-cream-latte", "name_ar": "لاتيه كريمة الزعفران", "name_en": "Saffron cream latte", "desc_ar": "إسبريسو وحليب مبخر تعلوه كريمة بالزعفران.", "desc_en": "Espresso and steamed milk topped with saffron cream.", "price": 27, "calories": 250, "tags": ["hot"], "allergens": ["milk"], "signature": true, "image": "images/saffron-cream-latte.webp", "available": true },
+        { "id": "caramel-cereal-iced-latte", "name_ar": "آيس لاتيه سيريال كراميل", "name_en": "Caramel cereal iced latte", "desc_ar": "حليب منقوع بحبوب الإفطار مع إسبريسو وكراميل وثلج.", "desc_en": "Cereal-steeped milk with espresso and caramel over ice.", "price": 26, "calories": 310, "tags": ["iced"], "allergens": ["milk", "gluten"], "signature": false, "image": null, "available": true },
+        { "id": "honey-lavender-cold-brew", "name_ar": "كولد برو عسل ولافندر", "name_en": "Honey lavender cold brew", "desc_ar": "قهوة منقوعة على البارد 18 ساعة مع شراب العسل واللافندر.", "desc_en": "18-hour cold brew with honey and lavender syrup.", "price": 25, "calories": 90, "tags": ["iced"], "allergens": [], "signature": false, "image": null, "available": true }
+      ]
+    },
+    {
+      "id": "desserts",
+      "name_ar": "الحلى",
+      "name_en": "Desserts",
+      "items": [
+        { "id": "pistachio-kunafa-cheesecake", "name_ar": "تشيز كيك كنافة بستاشيو", "name_en": "Pistachio kunafa cheesecake", "desc_ar": "قاعدة كنافة مقرمشة، تشيز كيك، وكريمة فستق.", "desc_en": "Crisp kunafa base, cheesecake and pistachio cream.", "price": 34, "calories": 480, "tags": ["new"], "allergens": ["milk", "nuts", "gluten", "eggs"], "signature": true, "image": "images/pistachio-kunafa-cheesecake.webp", "available": true },
+        { "id": "basque-cheesecake", "name_ar": "باسك تشيز كيك", "name_en": "Basque cheesecake", "desc_ar": "تشيز كيك مخبوز بسطح محروق وقوام كريمي.", "desc_en": "Baked cheesecake with a burnt top and a soft centre.", "price": 30, "calories": 420, "tags": [], "allergens": ["milk", "eggs", "gluten"], "signature": false, "image": null, "available": true },
+        { "id": "tiramisu-cup", "name_ar": "تيراميسو كوب", "name_en": "Tiramisu cup", "desc_ar": "بسكويت مغموس بالإسبريسو مع كريمة الماسكاربوني والكاكاو.", "desc_en": "Espresso-soaked biscuits, mascarpone cream and cocoa.", "price": 28, "calories": 390, "tags": [], "allergens": ["milk", "eggs", "gluten"], "signature": false, "image": null, "available": true },
+        { "id": "date-cake-toffee", "name_ar": "كيكة التمر بالتوفي", "name_en": "Date cake with warm toffee", "desc_ar": "كيكة تمر طرية مع صوص توفي دافئ.", "desc_en": "Soft date cake with warm toffee sauce.", "price": 26, "calories": 410, "tags": [], "allergens": ["milk", "eggs", "gluten"], "signature": false, "image": null, "available": true },
+        { "id": "dark-chocolate-fondant", "name_ar": "فوندان شوكولاتة داكنة", "name_en": "Dark chocolate fondant", "desc_ar": "كيكة شوكولاتة داكنة بقلب سائل، تُقدّم دافئة.", "desc_en": "Dark chocolate cake with a molten centre, served warm.", "price": 32, "calories": 450, "tags": [], "allergens": ["milk", "eggs", "gluten"], "signature": false, "image": null, "available": true }
+      ]
+    },
+    {
+      "id": "bakery",
+      "name_ar": "المخبوزات",
+      "name_en": "Bakery",
+      "items": [
+        { "id": "butter-croissant", "name_ar": "كرواسون زبدة", "name_en": "Butter croissant", "desc_ar": "كرواسون بالزبدة يُخبز كل صباح.", "desc_en": "All-butter croissant, baked every morning.", "price": 12, "calories": 280, "tags": [], "allergens": ["milk", "gluten", "eggs"], "signature": false, "image": null, "available": true },
+        { "id": "zaatar-cheese-croissant", "name_ar": "كرواسون زعتر وجبن", "name_en": "Zaatar & cheese croissant", "desc_ar": "كرواسون محشو بالزعتر وجبنة العكاوي.", "desc_en": "Croissant filled with zaatar and akkawi cheese.", "price": 16, "calories": 330, "tags": [], "allergens": ["milk", "gluten", "eggs"], "signature": false, "image": null, "available": true },
+        { "id": "cardamom-bun", "name_ar": "بن الهيل", "name_en": "Cardamom bun", "desc_ar": "عجينة ملفوفة بالزبدة والسكر والهيل.", "desc_en": "Rolled dough with butter, sugar and cardamom.", "price": 15, "calories": 310, "tags": [], "allergens": ["milk", "gluten", "eggs"], "signature": false, "image": null, "available": true },
+        { "id": "halloumi-sandwich", "name_ar": "ساندويتش حلوم", "name_en": "Halloumi sandwich", "desc_ar": "حلوم مشوي وطماطم وجرجير في خبز السوردو.", "desc_en": "Grilled halloumi, tomato and rocket on sourdough.", "price": 24, "calories": 420, "tags": [], "allergens": ["milk", "gluten"], "signature": false, "image": null, "available": true }
+      ]
+    }
+  ]
+}
