@@ -22,7 +22,7 @@ Change `menu.json` and redeploy. Nothing else needs touching.
 - **Price or calories:** change `price` / `calories` (numbers, no quotes).
 - **Sold out today:** set `"available": false`. The item greys out with "نفد اليوم".
 - **New / iced / hot tags:** `"tags": ["new", "iced"]`. Any of `new`, `iced`, `hot`.
-- **Allergens:** any of `milk`, `nuts`, `gluten`, `eggs`. Empty list shows "contains none of these".
+- **Allergens:** any of `milk`, `nuts`, `gluten`, `eggs`, `sesame`. Empty list shows "contains none of these".
 - **Choices** (e.g. the bean for Iced V60): add an `options` object like the one on `iced-v60`.
 - **Photo cards ("Fajr picks"):** any item with `"signature": true` and an `image` path appears in the photo row, in menu order.
 - **Hours:** `hours.default` applies every day; add a day key (`sun`, `mon`, `tue`, `wed`, `thu`, `fri`, `sat`) to override it. Closing after midnight works (`"close": "01:00"`). "Open now" is computed in Riyadh time (`timezone`), whatever time zone the customer's phone is set to.
