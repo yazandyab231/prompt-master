@@ -30,11 +30,11 @@ Change `menu.json` and redeploy. Nothing else needs touching.
 
 Validate the JSON before deploying (a missing comma breaks the whole menu): paste it into any JSON validator, or run `python3 -m json.tool menu.json`.
 
-## Swapping the photos
+## Photos
 
-The photos now in `images/` are **low-resolution interim placeholders** (200 to 512 px). Replace them with full-size versions under the same file names:
+The 5 photos are AI-generated (ElevenLabs, gpt-image model) for this demo. No real café's photos are used. To swap in a real café's own photos, replace the files under the same names:
 
-| File | Shown | Export at | Target size |
+| File | Shown | Size | Budget |
 |---|---|---|---|
 | `hero.webp` | Top of page | 1280 × 720 | ≤ 70 KB |
 | `date-cardamom-latte.webp`, `strawberry-cloud-matcha.webp`, `saffron-cream-latte.webp`, `pistachio-kunafa-cheesecake.webp` | Photo cards | 600 × 600 (square) | ≤ 50 KB each |
@@ -61,8 +61,7 @@ Drag the `fajr-menu` folder onto https://app.netlify.com/drop, or connect the re
 
 | | Performance | Accessibility | Best practices | SEO | Page weight |
 |---|---|---|---|---|---|
-| Placeholder photos | 100 | 100 | 100 | 100 | 228 KiB |
-| Full-size photos (~45 KB each) | 98 | | | | 416 KiB |
+| Final photos (28–50 KB each) | 99 | 100 | 100 | 100 | 400 KiB |
 
 Measured against a local server, so real-world numbers on Netlify and a phone network will differ somewhat. Re-run Lighthouse after deploying.
 
