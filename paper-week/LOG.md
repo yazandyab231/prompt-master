@@ -530,6 +530,38 @@ Wrap-up (16:15 ET): news watcher stopped (no process left). Scheduled tasks: DEL
 usage credits). PAUSED (enabled=false; deletion was not allowed here): 01SE34e5 (08:44), 01CXu5vw (:47),
 01SvFUKh (15:51), 01VsikGP (weekly). A paused task never fires; the owner can delete them in the scheduled-tasks list.
 
+# SECOND TEST: 2 weeks, rules v4 (Thu 2026-12-17 to the close on Wed 2026-12-30)
+
+Owner, Wed 12-16: "run another 2 weeks". Fresh pretend $5,000 (portfolio.json cash reset from 4,962.91 to 5,000.00;
+the first month's record stays above). Rules v4 in README: earnings rule, jumpy stocks get half a slot, guard off,
+checks at 09:52 / 12:47 / 15:51 only (saves usage), no always-on watcher.
+
+## Wed 2026-12-16 (after the close): pick for Thu 09:52
+
+- `momentum_pick.py` on the 12-16 closes: 1,333 liquid stocks, top 10% = 133, 63 pass the filters.
+- Dropped: MU (#6, reports earnings within days, and one share $802 > the $750 slot), BB (#24, "earnings ahead"),
+  IRDM (#11, Rocket Lab's $8B takeover cleared the FCC 12-15: a pending buyout); 3rd+ biotech/pharma (TNGX, DFTX
+  Definium, XERS, AMLX, REPL, CGON, XNCR, RLAY, TGTX); under $50M a day (OPTX, ETON, EVC, CLYM, PUBM, PRCH, FNKO, FOSL,
+  STGW, MRVI, DCTH); same industry as a stronger pick (LFST and BTSG behind ACHC).
+- Plan (slot $750, half $375; shares from the 12-16 close, recomputed at the live price at 09:52):
+  | sym | what | 12-1 mom | weight | close | shares |
+  |---|---|---|---|---|---|
+  | ERAS | Erasca, biotech | +340% | 0.5 (biotech) | 18.50 | 20 |
+  | TXG | 10x Genomics, lab tools | +249% | 0.5 (ATR 6.6%) | 71.67 | 5 |
+  | ORKA | Oruka, biotech | +230% | 0.5 (biotech) | 121.75 | 3 |
+  | ACHC | Acadia Healthcare, clinics | +172% | 1 | 34.37 | 21 |
+  | TBBB | BBB Foods, grocery (Mexico) | +108% | 1 | 65.64 | 11 |
+  | ZETA | Zeta Global, marketing software | +105% | 1 | 34.32 | 21 |
+  | OKTA | Okta, security software | +102% | 0.5 (ATR 8.4%) | 209.54 | 1 |
+  | SN | SharkNinja, appliances | +97% | 1 | 242.65 | 3 |
+- News (5 days): ERAS and ORKA each closed a big share sale (12-15/12-16; ORKA's psoriasis data was strong, +15.6%
+  on 12-16); TXG +17.5% on 12-16 with lab-tool stocks; ZETA $400M buyback and is buying Tealium ($525M); OKTA, SN,
+  ACHC, TBBB nothing material. No buyout, halt or legal news on any pick.
+- Earnings: no report is mentioned for any of the 8 in the news. From memory these companies usually report in
+  Feb/Mar, but that is NOT verified by a calendar (none reachable). The checks keep watching the headlines.
+- Risk noted: healthcare is 2.5 of the 6 slots (ERAS, ORKA, TXG, ACHC); the rules allow it.
+- Crypto: checked at 09:52 (BTC and ETH were far below their 50-day on 12-11).
+
 ## Scheduled check-ins
 
 All New York time, Monday to Friday, into this chat. Delete all of them after the final report.

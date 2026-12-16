@@ -1,5 +1,7 @@
 # Paper month: $5,000 pretend account (do not merge)
 
+**Now running: the second test, rules v4, 12-17 to 12-30 (section below).**
+
 Working files for a month of simulated trading with the day-trader skills, Thu 2026-11-12 to
 the close on Fri 2026-12-11 (extended from one week at the owner's request), with a weekly report
 every Friday from 2026-11-20. Pretend money only: no broker is
@@ -7,6 +9,43 @@ connected and nothing is ever placed. This folder lives on the session branch
 so it survives machine restarts; it is not meant for `main`.
 
 Trade-by-trade results: [LOG.md](LOG.md).
+
+## Second test, rules v4 (Thu 2026-12-17 to the close on Wed 2026-12-30)
+
+The owner asked for 2 more weeks after the first month (12-12: "run another 2 weeks"). Fresh pretend $5,000.
+Same 12-1 momentum picker as v3, with three fixes from the first month's lessons (LOG.md final report):
+
+- **Earnings rule (VSXY fell 20% on its report):** never hold a stock through an earnings report. Skip any pick
+  whose report falls before 12-30, and if a holding's report is announced inside the test, sell it at the next
+  check before the report and refill the slot. Source: the news headlines (no earnings calendar is reachable
+  here: Yahoo's calendar needs a login, api.nasdaq.com is not allowed). Report months from memory are a hint only.
+- **Jumpy stocks get half a slot (two biotechs carried, or sank, the first month):** biotech/pharma, or ATR >= 6%,
+  counts as 0.5 of a slot. Picks are added, strongest first, until the slots add up to 6. Max 2 biotech/pharma.
+- **Crash guard: off** (the owner turned it off on 11-23; it sold near the low on 11-17).
+- **Fewer checks, to save Claude usage** (the 12-11 reminder failed for lack of usage credits): 09:52, 12:47 and
+  15:51 ET on market days. No always-on news watcher; each check reads the news on every holding.
+
+Everything else as v3: pick with `momentum_pick.py` (top 10% by 12-1 momentum, above the 50-day, ATR >= 1%),
+strongest per industry, dollar volume >= $50M a day, drop pending buyouts/mergers. Slot = ($5,000 - $500 buffer) / 6
+= $750 (half slot $375), whole shares. -20% disaster stop from the entry; a stopped slot is refilled at the next
+09:52 check from a fresh `momentum_pick.py`. Crypto rule as v3 (BTC/ETH only while above the 50-day, max $400 each).
+Sell everything at 15:51 on Wed 12-30. Benchmark: $5,000 in SPY at its price when the first buys fill.
+Holidays: Thu 12-24 closes at 13:00 (the 12:47 and 15:51 checks then only check stops at the close prices);
+Fri 12-25 is closed.
+
+### Each check-in (rules v4)
+
+1. Setup below. `git pull`; read positions.json and the bottom of LOG.md.
+2. Stops: `python3 -I bracket_check.py SYM HH:MM STOP 999999 YYYY-MM-DD` for every position (entry time and date).
+   FILLED → `ticket.py fill --symbol SYM --side sell --qty Q --price STOP`, remove from positions.json, log it,
+   one chat line; refill at the next 09:52.
+3. News on every holding (`python3 -I $P/trader-news/news.py --tickers ... --no-sec --hours 24 --state <scratch>`).
+   Sell at the live price only on: an agreed buyout/merger, a halt, fraud/SEC charges, bankruptcy or delisting,
+   or an earnings report due before the next check (earnings rule). Everything else: hold.
+4. 09:52 only: buy refills at the live price (`ticket.py fill --side buy`), add to positions.json; crypto rule.
+5. 15:51 on Fri 12-18 and Thu 12-24: short weekly report. 15:51 Wed 12-30: sell everything at the live price.
+6. Commit and push after every change. One short chat line after every buy, sell or material news; otherwise
+   one short line and no commit.
 
 ## Rules v3 (from Fri 2026-11-13): momentum portfolio. These replace v2 and v1.
 
