@@ -17,8 +17,9 @@ Same 12-1 momentum picker as v3, with three fixes from the first month's lessons
 
 - **Earnings rule (VSXY fell 20% on its report):** never hold a stock through an earnings report. Skip any pick
   whose report falls before 12-30, and if a holding's report is announced inside the test, sell it at the next
-  check before the report and refill the slot. Source: the news headlines (no earnings calendar is reachable
-  here: Yahoo's calendar needs a login, api.nasdaq.com is not allowed). Report months from memory are a hint only.
+  check before the report and refill the slot. Source: Nasdaq's earnings calendar
+  (`https://api.nasdaq.com/api/calendar/earnings?date=YYYY-MM-DD`, allowed by the owner 12-16), read for every
+  market day left in the test at each 09:52 check, plus the news headlines.
 - **Jumpy stocks get half a slot (two biotechs carried, or sank, the first month):** biotech/pharma, or ATR >= 6%,
   counts as 0.5 of a slot. Picks are added, strongest first, until the slots add up to 6. Max 2 biotech/pharma.
 - **Crash guard: off** (the owner turned it off on 11-23; it sold near the low on 11-17).

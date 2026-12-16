@@ -557,8 +557,9 @@ checks at 09:52 / 12:47 / 15:51 only (saves usage), no always-on watcher.
 - News (5 days): ERAS and ORKA each closed a big share sale (12-15/12-16; ORKA's psoriasis data was strong, +15.6%
   on 12-16); TXG +17.5% on 12-16 with lab-tool stocks; ZETA $400M buyback and is buying Tealium ($525M); OKTA, SN,
   ACHC, TBBB nothing material. No buyout, halt or legal news on any pick.
-- Earnings: no report is mentioned for any of the 8 in the news. From memory these companies usually report in
-  Feb/Mar, but that is NOT verified by a calendar (none reachable). The checks keep watching the headlines.
+- Earnings (VERIFIED, Nasdaq earnings calendar, owner allowed api.nasdaq.com 12-16): read every market day 12-17
+  to 12-30 (105 reports in all). None of the 8 picks reports in the test. MU and BB both report 12-17 after the
+  close, which confirms dropping them.
 - Risk noted: healthcare is 2.5 of the 6 slots (ERAS, ORKA, TXG, ACHC); the rules allow it.
 - Crypto: checked at 09:52 (BTC and ETH were far below their 50-day on 12-11).
 
