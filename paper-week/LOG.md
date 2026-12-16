@@ -564,16 +564,15 @@ checks at 09:52 / 12:47 / 15:51 only (saves usage), no always-on watcher.
 
 ## Scheduled check-ins
 
-All New York time, Monday to Friday, into this chat. Delete all of them after the final report.
+Second test (rules v4), New York time, market days, into this chat. The final report pauses the three check-ins.
 
 | id | when |
 |----|------|
-| trig_01SE34e59CYoFJFeQxuKh7BP | 08:44 pre-market review |
-| trig_01QYVfcb4TDatGu1VypE2b5T | 09:52 after the opening range (was 09:48) |
-| trig_01H8KZFjBq7iD5vyJDZA6guv | 10:17 to 15:17 hourly, intraday |
-| trig_01CXu5vwBQK46E25FzWHKwRs | 10:47 to 14:47 hourly, intraday |
-| trig_01Mm6LMTrhLm856n8whte46a | 15:33 pre-close review |
-| trig_01SvFUKhs3mbZtaaL6vDwfrw | 15:51 flat by close |
-| trig_016bKygZ9PTh3aiexwEtUHXR | once, Fri 2026-12-11 16:12, final report (was Thu 11-19) |
-| trig_01VsikGPHoRDWNsykG3BnLWj | Fridays 16:21, weekly report (from 11-20) |
-| trig_011HsZPUjU6nUx4agGiXkq2o | once, Fri 2026-12-11 18:07 Riyadh (10:07 NY): reminder to the owner in a new chat, with a phone push |
+| trig_01SE34e59CYoFJFeQxuKh7BP | 09:52 check: stops, news, earnings rule, buys/refills (was the 08:44 pre-market) |
+| trig_01CXu5vwBQK46E25FzWHKwRs | 12:47 midday check: stops, news (was hourly :47) |
+| trig_01SvFUKhs3mbZtaaL6vDwfrw | 15:51 close check: stops, news, day summary; weekly report Fri 12-18 and Thu 12-24; sell all Wed 12-30 |
+| trig_01W3xiarv15aMP4o2ZhFeujm | once, Wed 2026-12-30 16:12: final report, then pause the three above |
+| trig_01VsikGPHoRDWNsykG3BnLWj | paused (old weekly report; not used) |
+
+First month's tasks: 09:52 (01QYVfcb), :17 (01H8KZFj), 15:33 (01Mm6LMT), final report (016bKygZ) and the reminder
+(011HsZPU) were deleted on 12-11.
