@@ -1,4 +1,101 @@
 {
-  "cash": 5000.0,
-  "positions": []
+  "cash": 773.36,
+  "positions": [
+    {
+      "ticker": "ERAS",
+      "shares": 19.0,
+      "lots": [
+        {
+          "id": "ERAS-1",
+          "date": "2026-12-17",
+          "shares": 19.0,
+          "cost": 370.12
+        }
+      ]
+    },
+    {
+      "ticker": "TXG",
+      "shares": 5.0,
+      "lots": [
+        {
+          "id": "TXG-1",
+          "date": "2026-12-17",
+          "shares": 5.0,
+          "cost": 369.5
+        }
+      ]
+    },
+    {
+      "ticker": "ORKA",
+      "shares": 3.0,
+      "lots": [
+        {
+          "id": "ORKA-1",
+          "date": "2026-12-17",
+          "shares": 3.0,
+          "cost": 366.72
+        }
+      ]
+    },
+    {
+      "ticker": "ACHC",
+      "shares": 21.0,
+      "lots": [
+        {
+          "id": "ACHC-1",
+          "date": "2026-12-17",
+          "shares": 21.0,
+          "cost": 723.03
+        }
+      ]
+    },
+    {
+      "ticker": "TBBB",
+      "shares": 11.0,
+      "lots": [
+        {
+          "id": "TBBB-1",
+          "date": "2026-12-17",
+          "shares": 11.0,
+          "cost": 726.0
+        }
+      ]
+    },
+    {
+      "ticker": "ZETA",
+      "shares": 20.0,
+      "lots": [
+        {
+          "id": "ZETA-1",
+          "date": "2026-12-17",
+          "shares": 20.0,
+          "cost": 717.6
+        }
+      ]
+    },
+    {
+      "ticker": "OKTA",
+      "shares": 1.0,
+      "lots": [
+        {
+          "id": "OKTA-1",
+          "date": "2026-12-17",
+          "shares": 1.0,
+          "cost": 212.52
+        }
+      ]
+    },
+    {
+      "ticker": "SN",
+      "shares": 3.0,
+      "lots": [
+        {
+          "id": "SN-1",
+          "date": "2026-12-17",
+          "shares": 3.0,
+          "cost": 741.15
+        }
+      ]
+    }
+  ]
 }

@@ -563,6 +563,24 @@ checks at 09:52 / 12:47 / 15:51 only (saves usage), no always-on watcher.
 - Risk noted: healthcare is 2.5 of the 6 slots (ERAS, ORKA, TXG, ACHC); the rules allow it.
 - Crypto: checked at 09:52 (BTC and ETH were far below their 50-day on 12-11).
 
+## Thu 2026-12-17
+
+- 09:52 BUYS (plan from 12-16, at the live price; news since 12-16 nothing material: TXG and ZETA follow-ups to
+  Wednesday's jump and buyback, ERAS offering closed; earnings: none in the test, Nasdaq calendar):
+  | sym | qty | entry | stop (-20%) | cost | weight |
+  |---|---|---|---|---|---|
+  | ERAS | 19 | 19.48 | 15.58 | 370.12 | 0.5 |
+  | TXG | 5 | 73.90 | 59.12 | 369.50 | 0.5 |
+  | ORKA | 3 | 122.24 | 97.79 | 366.72 | 0.5 |
+  | ACHC | 21 | 34.43 | 27.54 | 723.03 | 1 |
+  | TBBB | 11 | 66.00 | 52.80 | 726.00 | 1 |
+  | ZETA | 20 | 35.88 | 28.70 | 717.60 | 1 |
+  | OKTA | 1 | 212.52 | 170.01 | 212.52 | 0.5 |
+  | SN | 3 | 247.05 | 197.64 | 741.15 | 1 |
+  Invested $4,226.64, cash $773.36. ERAS opened +5.3% and ZETA +4.6% above Wednesday's close before we bought.
+- **BENCHMARK (test 2): $5,000 in SPY at 709.62 (09:52 12-17) = 7.0460 shares.**
+- Crypto: BTC 45,501 vs 50d 61,476; ETH 1,448 vs 1,780: both below, stay out.
+
 ## Scheduled check-ins
 
 Second test (rules v4), New York time, market days, into this chat. The final report pauses the three check-ins.

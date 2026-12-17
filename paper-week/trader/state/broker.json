@@ -219,6 +219,86 @@
       "qty": "2",
       "price": 195.34,
       "plain": "SELL 2 OKTA at 195.34"
+    },
+    {
+      "at": "2026-12-17T09:52:53-05:00",
+      "date": "2026-12-17",
+      "status": "filled",
+      "symbol": "ERAS",
+      "side": "buy",
+      "qty": "19",
+      "price": 19.48,
+      "plain": "BUY 19 ERAS at 19.48"
+    },
+    {
+      "at": "2026-12-17T09:52:53-05:00",
+      "date": "2026-12-17",
+      "status": "filled",
+      "symbol": "TXG",
+      "side": "buy",
+      "qty": "5",
+      "price": 73.9,
+      "plain": "BUY 5 TXG at 73.90"
+    },
+    {
+      "at": "2026-12-17T09:52:53-05:00",
+      "date": "2026-12-17",
+      "status": "filled",
+      "symbol": "ORKA",
+      "side": "buy",
+      "qty": "3",
+      "price": 122.24,
+      "plain": "BUY 3 ORKA at 122.24"
+    },
+    {
+      "at": "2026-12-17T09:52:54-05:00",
+      "date": "2026-12-17",
+      "status": "filled",
+      "symbol": "ACHC",
+      "side": "buy",
+      "qty": "21",
+      "price": 34.43,
+      "plain": "BUY 21 ACHC at 34.43"
+    },
+    {
+      "at": "2026-12-17T09:52:54-05:00",
+      "date": "2026-12-17",
+      "status": "filled",
+      "symbol": "TBBB",
+      "side": "buy",
+      "qty": "11",
+      "price": 66.0,
+      "plain": "BUY 11 TBBB at 66.00"
+    },
+    {
+      "at": "2026-12-17T09:52:54-05:00",
+      "date": "2026-12-17",
+      "status": "filled",
+      "symbol": "ZETA",
+      "side": "buy",
+      "qty": "20",
+      "price": 35.88,
+      "plain": "BUY 20 ZETA at 35.88"
+    },
+    {
+      "at": "2026-12-17T09:52:54-05:00",
+      "date": "2026-12-17",
+      "status": "filled",
+      "symbol": "OKTA",
+      "side": "buy",
+      "qty": "1",
+      "price": 212.52,
+      "plain": "BUY 1 OKTA at 212.52"
+    },
+    {
+      "at": "2026-12-17T09:52:55-05:00",
+      "date": "2026-12-17",
+      "status": "filled",
+      "symbol": "SN",
+      "side": "buy",
+      "qty": "3",
+      "price": 247.05,
+      "plain": "BUY 3 SN at 247.05"
     }
   ]
 }

@@ -1,3 +1,100 @@
 {
-  "positions": []
+  "positions": [
+    {
+      "symbol": "ERAS",
+      "name": "Erasca (biotech)",
+      "qty": 19,
+      "entry": 19.48,
+      "date": "2026-12-17",
+      "time": "09:52",
+      "stop": 15.58,
+      "kind": "momentum-v4",
+      "weight": 0.5,
+      "exit_by": "2026-12-30"
+    },
+    {
+      "symbol": "TXG",
+      "name": "10x Genomics (lab tools)",
+      "qty": 5,
+      "entry": 73.9,
+      "date": "2026-12-17",
+      "time": "09:52",
+      "stop": 59.12,
+      "kind": "momentum-v4",
+      "weight": 0.5,
+      "exit_by": "2026-12-30"
+    },
+    {
+      "symbol": "ORKA",
+      "name": "Oruka Therapeutics (biotech)",
+      "qty": 3,
+      "entry": 122.24,
+      "date": "2026-12-17",
+      "time": "09:52",
+      "stop": 97.79,
+      "kind": "momentum-v4",
+      "weight": 0.5,
+      "exit_by": "2026-12-30"
+    },
+    {
+      "symbol": "ACHC",
+      "name": "Acadia Healthcare (clinics)",
+      "qty": 21,
+      "entry": 34.43,
+      "date": "2026-12-17",
+      "time": "09:52",
+      "stop": 27.54,
+      "kind": "momentum-v4",
+      "weight": 1,
+      "exit_by": "2026-12-30"
+    },
+    {
+      "symbol": "TBBB",
+      "name": "BBB Foods (grocery, Mexico)",
+      "qty": 11,
+      "entry": 66.0,
+      "date": "2026-12-17",
+      "time": "09:52",
+      "stop": 52.8,
+      "kind": "momentum-v4",
+      "weight": 1,
+      "exit_by": "2026-12-30"
+    },
+    {
+      "symbol": "ZETA",
+      "name": "Zeta Global (marketing software)",
+      "qty": 20,
+      "entry": 35.88,
+      "date": "2026-12-17",
+      "time": "09:52",
+      "stop": 28.7,
+      "kind": "momentum-v4",
+      "weight": 1,
+      "exit_by": "2026-12-30"
+    },
+    {
+      "symbol": "OKTA",
+      "name": "Okta (security software)",
+      "qty": 1,
+      "entry": 212.52,
+      "date": "2026-12-17",
+      "time": "09:52",
+      "stop": 170.01,
+      "kind": "momentum-v4",
+      "weight": 0.5,
+      "exit_by": "2026-12-30"
+    },
+    {
+      "symbol": "SN",
+      "name": "SharkNinja (appliances)",
+      "qty": 3,
+      "entry": 247.05,
+      "date": "2026-12-17",
+      "time": "09:52",
+      "stop": 197.64,
+      "kind": "momentum-v4",
+      "weight": 1,
+      "exit_by": "2026-12-30"
+    }
+  ]
 }
