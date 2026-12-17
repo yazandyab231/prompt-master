@@ -580,6 +580,10 @@ checks at 09:52 / 12:47 / 15:51 only (saves usage), no always-on watcher.
   Invested $4,226.64, cash $773.36. ERAS opened +5.3% and ZETA +4.6% above Wednesday's close before we bought.
 - **BENCHMARK (test 2): $5,000 in SPY at 709.62 (09:52 12-17) = 7.0460 shares.**
 - Crypto: BTC 45,501 vs 50d 61,476; ETH 1,448 vs 1,780: both below, stay out.
+- 12:49 midday: all stops OPEN, no material news (TXG expands UC San Diego research deal). Account $4,983.66 vs bench $5,049.52.
+- 15:51 CLOSE: all 8 stops OPEN; news: only a ZETA "surges 91% in six months" opinion piece. ZETA +4.7%, SN +0.1%,
+  OKTA -0.1%, ERAS -1.1%, TBBB -1.4%, ACHC -1.8%, ORKA -5.1%, TXG -5.7% since entry.
+  Account $4,967.95 (-0.64%). Bench 7.0460 x SPY 716.52 = $5,048.60 (+0.97%). BEHIND by $80.64 (SPY rose 1% after our buys).
 
 ## Scheduled check-ins
 
