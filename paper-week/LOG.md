@@ -594,6 +594,16 @@ checks at 09:52 / 12:47 / 15:51 only (saves usage), no always-on watcher.
   Earnings re-check on the Nasdaq calendar failed (every day timed out, 3 tries each, ~10:05); the 12-16 read of
   every day to 12-30 found no report for any holding, and no headline mentions one. Retry at the next 09:52.
   Crypto: BTC 44,895 vs 50d 60,804; ETH 1,465 vs 1,765: both below, stay out.
+- 12:49 midday: all stops OPEN, no material news. Account $5,044.04 vs bench $5,116.90 (behind $72.86).
+- 15:51 CLOSE: all 8 stops OPEN. News: Wells Fargo raised its OKTA target to $245 (OKTA +5.2% today); OKTA
+  post-quantum roadmap; SN on an IBD holiday-spending list. Nothing that triggers a sale.
+  Account $5,089.16 (+1.78%). Bench 7.0460 x SPY 726.58 = $5,119.45 (+2.39%). BEHIND by $30.29.
+
+### Test 2, weekly report 1 (Thu 12-17 to Fri 12-18, 2 market days, at 15:51)
+- Account $5,089.16 (+$89.16, +1.8%) vs SPY benchmark $5,119.45 (+$119.45, +2.4%): SPY ahead by $30.
+- Best: ZETA +8.1%, OKTA +5.4%, SN +2.6%, ACHC +2.5%. Worst: TXG -2.7%, ORKA -2.1%. No stop hit, no sale.
+- Lesson: two days say nothing; SPY rose 1% in the hour after our buys, which is most of the gap. $773 cash
+  (15%) also lags in a rising market.
 
 ## Scheduled check-ins
 
