@@ -591,8 +591,9 @@ checks at 09:52 / 12:47 / 15:51 only (saves usage), no always-on watcher.
   sector/opinion pieces (Okta vs Fortinet, AI-selling survivors); ACHC "earnings estimates rise" (Zacks piece);
   SN recap. No buyout, halt, fraud, bankruptcy or delisting. No refills needed (8 of 8 held).
   Account $5,035.48 (+0.71%). Bench 7.0460 x SPY 719.47 = $5,069.39 (+1.39%). Behind by $33.91.
-  Earnings re-check on the Nasdaq calendar: the site was slow (timed out); the 12-16 read of every day to 12-30
-  found no report for any holding.
+  Earnings re-check on the Nasdaq calendar failed (every day timed out, 3 tries each, ~10:05); the 12-16 read of
+  every day to 12-30 found no report for any holding, and no headline mentions one. Retry at the next 09:52.
+  Crypto: BTC 44,895 vs 50d 60,804; ETH 1,465 vs 1,765: both below, stay out.
 
 ## Scheduled check-ins
 
