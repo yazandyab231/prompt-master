@@ -585,6 +585,15 @@ checks at 09:52 / 12:47 / 15:51 only (saves usage), no always-on watcher.
   OKTA -0.1%, ERAS -1.1%, TBBB -1.4%, ACHC -1.8%, ORKA -5.1%, TXG -5.7% since entry.
   Account $4,967.95 (-0.64%). Bench 7.0460 x SPY 716.52 = $5,048.60 (+0.97%). BEHIND by $80.64 (SPY rose 1% after our buys).
 
+## Fri 2026-12-18
+
+- 09:52: all 8 stops OPEN. News (18 h): ORKA closed its upsized $920M share sale; OKTA +5.4% at the open with
+  sector/opinion pieces (Okta vs Fortinet, AI-selling survivors); ACHC "earnings estimates rise" (Zacks piece);
+  SN recap. No buyout, halt, fraud, bankruptcy or delisting. No refills needed (8 of 8 held).
+  Account $5,035.48 (+0.71%). Bench 7.0460 x SPY 719.47 = $5,069.39 (+1.39%). Behind by $33.91.
+  Earnings re-check on the Nasdaq calendar: the site was slow (timed out); the 12-16 read of every day to 12-30
+  found no report for any holding.
+
 ## Scheduled check-ins
 
 Second test (rules v4), New York time, market days, into this chat. The final report pauses the three check-ins.
