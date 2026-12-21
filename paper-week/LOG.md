@@ -605,6 +605,14 @@ checks at 09:52 / 12:47 / 15:51 only (saves usage), no always-on watcher.
 - Lesson: two days say nothing; SPY rose 1% in the hour after our buys, which is most of the gap. $773 cash
   (15%) also lags in a rising market.
 
+## Mon 2026-12-21
+
+- 09:52: all 8 stops OPEN. Weekend news: OKTA CFO sold $11.8M of stock (insider sale), new board member, opinion
+  pieces; ZETA mentioned in a Palantir piece. No buyout, halt, fraud, bankruptcy or delisting: hold all, no refills.
+  Account $5,113.15 (+2.26%). Bench 7.0460 x SPY 730.33 = $5,145.91 (+2.92%). Behind by $32.76.
+  Earnings: Nasdaq calendar timed out again for all 7 days left (3rd failed try since 12-16); the 12-16 read found
+  no holding reporting, and no headline mentions a report. Crypto: BTC 44,841 vs 50d 58,929; ETH 1,475 vs 1,722: out.
+
 ## Scheduled check-ins
 
 Second test (rules v4), New York time, market days, into this chat. The final report pauses the three check-ins.
