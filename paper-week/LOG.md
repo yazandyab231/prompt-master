@@ -612,6 +612,9 @@ checks at 09:52 / 12:47 / 15:51 only (saves usage), no always-on watcher.
   Account $5,113.15 (+2.26%). Bench 7.0460 x SPY 730.33 = $5,145.91 (+2.92%). Behind by $32.76.
   Earnings: Nasdaq calendar timed out again for all 7 days left (3rd failed try since 12-16); the 12-16 read found
   no holding reporting, and no headline mentions a report. Crypto: BTC 44,841 vs 50d 58,929; ETH 1,475 vs 1,722: out.
+- 12:49 midday: all stops OPEN, no news. Account $5,092.60 vs bench $5,151.75 (behind $59.15).
+- 15:51 CLOSE: all 8 stops OPEN; news: only opinion pieces (BofA on cybersecurity incl. OKTA; SN in a consumer list).
+  Account $5,078.62 (+1.57%), -$10.61 today. Bench 7.0460 x SPY 731.10 = $5,151.33 (+3.03%). BEHIND by $72.71.
 
 ## Scheduled check-ins
 
