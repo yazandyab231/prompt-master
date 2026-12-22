@@ -622,6 +622,12 @@ checks at 09:52 / 12:47 / 15:51 only (saves usage), no always-on watcher.
   no refills. Account $5,042.18 (+0.84%). Bench 7.0460 x SPY 727.53 = $5,126.18 (+2.52%). Behind by $84.00.
   Earnings: Nasdaq calendar unreachable again (all 6 days timed out); 12-16 read: none. Crypto: BTC 45,347 vs 50d
   58,305; ETH 1,471 vs 1,706: out.
+- 12:49 midday: all stops OPEN, no material news. Account $5,023.06 vs bench $5,115.18 (behind $92.13).
+- 15:51 CLOSE: all 8 stops OPEN. NEWS: SN -7.5% today, "FDA flags safety concerns / probes CryoGlow LED face masks"
+  (14:51 and 15:34 headlines). A regulator looking at one product line is not a buyout, halt, fraud or SEC charge,
+  bankruptcy or delisting, so the rules say HOLD; SN's -20% stop (197.64) is 15.7% below 234.45. TXG -6.1% and
+  ERAS -3.9% today with no news.
+  Account $4,977.75 (-0.44%), -$105.57 today. Bench 7.0460 x SPY 728.29 = $5,131.53 (+2.63%). BEHIND by $153.78.
 
 ## Scheduled check-ins
 
