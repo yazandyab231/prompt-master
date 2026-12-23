@@ -636,6 +636,10 @@ checks at 09:52 / 12:47 / 15:51 only (saves usage), no always-on watcher.
   Account $4,976.62 (-0.47%). Bench 7.0460 x SPY 730.74 = $5,148.79 (+2.98%). Behind by $172.17.
   Earnings: Nasdaq calendar unreachable again (5 of 5 days timed out); 12-16 read: none. Crypto: BTC 46,448 vs 50d
   57,740; ETH 1,493 vs 1,692: out.
+- 12:48 midday: all stops OPEN, no material news. Account $5,004.28 vs bench $5,156.76 (behind $152.48).
+- 15:51 CLOSE: all 8 stops OPEN. News: SN recap of yesterday's FDA notice (SN +3.6% today); OKTA opinion piece.
+  Nothing that triggers a sale. ERAS +7.8% today with no news.
+  Account $5,032.85 (+0.66%), +$48.52 today. Bench 7.0460 x SPY 733.89 = $5,171.02 (+3.42%). BEHIND by $138.17.
 
 ## Scheduled check-ins
 
