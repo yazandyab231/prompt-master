@@ -648,6 +648,18 @@ checks at 09:52 / 12:47 / 15:51 only (saves usage), no always-on watcher.
   refills. Account $5,090.05 (+1.80%). Bench 7.0460 x SPY 738.70 = $5,204.88 (+4.10%). Behind by $114.84.
   Earnings: Nasdaq calendar unreachable again (4 of 4 days timed out); 12-16 read: none. Crypto: BTC 48,940 vs 50d
   57,121; ETH 1,576 vs 1,676: out.
+- 12:48 midday: all stops OPEN. News: Jefferies calls the SN sell-off a buying opportunity. Account $5,050.54 vs
+  bench $5,208.90 (behind $158.35).
+- 15:51 CLOSE (market closed 13:00; prices are the 13:00 close): all 8 stops OPEN. News: OKTA sector rally piece,
+  ZETA customer-spend piece. Nothing that triggers a sale.
+  Account $5,050.53 (+1.01%), +$6.17 today. Bench 7.0460 x SPY 740.23 = $5,215.66 (+4.31%). BEHIND by $165.13.
+
+### Test 2, weekly report 2 (Thu 12-24, market shut Fri 12-25)
+
+- Account $5,050.53 (+1.01%) vs SPY benchmark $5,215.66 (+4.31%). SPY is ahead by $165.13.
+- Best: OKTA +8.4% (1 share, +$17.95); best in dollars ACHC +6.4% (+$45.99). Worst: TXG -4.2% (-$15.40);
+  worst in dollars TBBB -2.5% (-$18.37).
+- No stops hit, no sales, no refills in test 2 so far. 3 trading days left (12-28, 12-29, 12-30).
 
 ## Scheduled check-ins
 
