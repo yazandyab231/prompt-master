@@ -641,6 +641,14 @@ checks at 09:52 / 12:47 / 15:51 only (saves usage), no always-on watcher.
   Nothing that triggers a sale. ERAS +7.8% today with no news.
   Account $5,032.85 (+0.66%), +$48.52 today. Bench 7.0460 x SPY 733.89 = $5,171.02 (+3.42%). BEHIND by $138.17.
 
+## Thu 2026-12-24 (early close 13:00)
+
+- 09:52: all 8 stops OPEN. News: SN opinion pieces on the FDA mask review, one mentions an "index exit" (leaving a
+  stock index is not a delisting from the exchange, so not a sell trigger); OKTA/ACHC general pieces. No sale, no
+  refills. Account $5,090.05 (+1.80%). Bench 7.0460 x SPY 738.70 = $5,204.88 (+4.10%). Behind by $114.84.
+  Earnings: Nasdaq calendar unreachable again (4 of 4 days timed out); 12-16 read: none. Crypto: BTC 48,940 vs 50d
+  57,121; ETH 1,576 vs 1,676: out.
+
 ## Scheduled check-ins
 
 Second test (rules v4), New York time, market days, into this chat. The final report pauses the three check-ins.
