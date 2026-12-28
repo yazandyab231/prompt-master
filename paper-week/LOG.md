@@ -669,6 +669,9 @@ checks at 09:52 / 12:47 / 15:51 only (saves usage), no always-on watcher.
   Account $5,043.60 (+0.87%). Bench 7.0460 x SPY 735.62 = $5,183.18 (+3.66%). Behind by $139.58.
   Earnings: Nasdaq calendar unreachable again (3 of 3 days timed out); 12-16 read: none. Crypto: BTC 48,431 vs 50d
   55,022; ETH 1,536 vs 1,625: out.
+- 12:49 midday: all stops OPEN, no news. Account $5,024.55 vs bench $5,194.17 (behind $169.62).
+- 15:51 CLOSE: all 8 stops OPEN, no new headlines. ERAS -3.6% today with no news.
+  Account $5,019.82 (+0.40%), -$30.71 today. Bench 7.0460 x SPY 737.81 = $5,198.61 (+3.97%). BEHIND by $178.79.
 
 ## Scheduled check-ins
 
