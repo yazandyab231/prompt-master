@@ -661,6 +661,15 @@ checks at 09:52 / 12:47 / 15:51 only (saves usage), no always-on watcher.
   worst in dollars TBBB -2.5% (-$18.37).
 - No stops hit, no sales, no refills in test 2 so far. 3 trading days left (12-28, 12-29, 12-30).
 
+## Mon 2026-12-28
+
+- 09:52: all 8 stops OPEN. Weekend news: an opinion piece says cyber names "like Okta" could be takeover targets for
+  Microsoft/Alphabet (speculation, no deal announced, so not a sell trigger); SN mask consumer story and value
+  pieces; ACHC/ZETA/OKTA opinion pieces. No sale, no refills.
+  Account $5,043.60 (+0.87%). Bench 7.0460 x SPY 735.62 = $5,183.18 (+3.66%). Behind by $139.58.
+  Earnings: Nasdaq calendar unreachable again (3 of 3 days timed out); 12-16 read: none. Crypto: BTC 48,431 vs 50d
+  55,022; ETH 1,536 vs 1,625: out.
+
 ## Scheduled check-ins
 
 Second test (rules v4), New York time, market days, into this chat. The final report pauses the three check-ins.
