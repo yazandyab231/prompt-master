@@ -673,6 +673,14 @@ checks at 09:52 / 12:47 / 15:51 only (saves usage), no always-on watcher.
 - 15:51 CLOSE: all 8 stops OPEN, no new headlines. ERAS -3.6% today with no news.
   Account $5,019.82 (+0.40%), -$30.71 today. Bench 7.0460 x SPY 737.81 = $5,198.61 (+3.97%). BEHIND by $178.79.
 
+## Tue 2026-12-29
+
+- 09:52: all 8 stops OPEN. News: TXG to present at the J.P. Morgan Healthcare Conference (January, after the test);
+  TXG mentioned in an ARK fund piece. No sale, no refills.
+  Account $5,048.68 (+0.97%). Bench 7.0460 x SPY 737.71 = $5,197.90 (+3.96%). Behind by $149.23.
+  Earnings: Nasdaq calendar unreachable again (2 of 2 days timed out); 12-16 read: none. Crypto: BTC 48,325 vs 50d
+  54,495; ETH 1,551 vs 1,614: out.
+
 ## Scheduled check-ins
 
 Second test (rules v4), New York time, market days, into this chat. The final report pauses the three check-ins.
