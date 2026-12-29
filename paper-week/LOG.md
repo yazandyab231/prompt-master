@@ -680,6 +680,10 @@ checks at 09:52 / 12:47 / 15:51 only (saves usage), no always-on watcher.
   Account $5,048.68 (+0.97%). Bench 7.0460 x SPY 737.71 = $5,197.90 (+3.96%). Behind by $149.23.
   Earnings: Nasdaq calendar unreachable again (2 of 2 days timed out); 12-16 read: none. Crypto: BTC 48,325 vs 50d
   54,495; ETH 1,551 vs 1,614: out.
+- 12:48 midday: all stops OPEN. News: ERAS 3-month rally recap. Account $5,058.77 vs bench $5,185.57 (behind $126.80).
+- 15:51 CLOSE: all 8 stops OPEN. News: OKTA +4.9% on a cybersecurity rally (Wyoming declared a cyber emergency).
+  Not a sell trigger. ERAS -3.5% today with no news.
+  Account $5,038.90 (+0.78%), +$10.91 today. Bench 7.0460 x SPY 736.23 = $5,187.48 (+3.75%). BEHIND by $148.58.
 
 ## Scheduled check-ins
 
