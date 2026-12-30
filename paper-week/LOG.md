@@ -691,6 +691,23 @@ checks at 09:52 / 12:47 / 15:51 only (saves usage), no always-on watcher.
   attacks; sector and analyst pieces). Not a sell trigger. No sale, no refills (the test ends at today's 15:51).
   Account $5,064.73 (+1.29%). Bench 7.0460 x SPY 735.96 = $5,185.57 (+3.71%). Behind by $120.84.
   Earnings: Nasdaq calendar for 12-30 unreachable (timed out); 12-16 read: none. Crypto: not bought on the last day.
+- 12:49 midday: all stops OPEN. News: more cybersecurity-rally pieces on OKTA. Account $5,000.08 vs bench
+  $5,147.88 (behind $147.80).
+- 15:51 CLOSE: all 8 stops OPEN, then SOLD EVERYTHING at the live price (ticket.py fill, 15:51:54-57 ET):
+
+  | Stock | Shares | Bought | Sold | P&L |
+  |---|---|---|---|---|
+  | ERAS | 19 | 19.48 | 17.94 | -29.26 |
+  | TXG | 5 | 73.90 | 71.42 | -12.40 |
+  | ORKA | 3 | 122.24 | 112.78 | -28.38 |
+  | ACHC | 21 | 34.43 | 36.20 | +37.17 |
+  | TBBB | 11 | 66.00 | 63.08 | -32.12 |
+  | ZETA | 20 | 35.88 | 36.38 | +10.00 |
+  | OKTA | 1 | 212.52 | 253.90 | +41.38 |
+  | SN | 3 | 247.05 | 243.00 | -12.15 |
+
+  Total -$25.76. Cash $4,974.24 (-0.52%), positions.json empty. Bench 7.0460 x SPY 730.31 (15:51) = $5,145.76
+  (+2.92%). BEHIND by $171.52. The final report (at 16:12) uses SPY's official close.
 
 ## Scheduled check-ins
 

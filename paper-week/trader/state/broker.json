@@ -299,6 +299,86 @@
       "qty": "3",
       "price": 247.05,
       "plain": "BUY 3 SN at 247.05"
+    },
+    {
+      "at": "2026-12-30T15:51:55-05:00",
+      "date": "2026-12-30",
+      "status": "filled",
+      "symbol": "ERAS",
+      "side": "sell",
+      "qty": "19",
+      "price": 17.94,
+      "plain": "SELL 19 ERAS at 17.94"
+    },
+    {
+      "at": "2026-12-30T15:51:55-05:00",
+      "date": "2026-12-30",
+      "status": "filled",
+      "symbol": "TXG",
+      "side": "sell",
+      "qty": "5",
+      "price": 71.42,
+      "plain": "SELL 5 TXG at 71.42"
+    },
+    {
+      "at": "2026-12-30T15:51:55-05:00",
+      "date": "2026-12-30",
+      "status": "filled",
+      "symbol": "ORKA",
+      "side": "sell",
+      "qty": "3",
+      "price": 112.78,
+      "plain": "SELL 3 ORKA at 112.78"
+    },
+    {
+      "at": "2026-12-30T15:51:56-05:00",
+      "date": "2026-12-30",
+      "status": "filled",
+      "symbol": "ACHC",
+      "side": "sell",
+      "qty": "21",
+      "price": 36.2,
+      "plain": "SELL 21 ACHC at 36.20"
+    },
+    {
+      "at": "2026-12-30T15:51:56-05:00",
+      "date": "2026-12-30",
+      "status": "filled",
+      "symbol": "TBBB",
+      "side": "sell",
+      "qty": "11",
+      "price": 63.08,
+      "plain": "SELL 11 TBBB at 63.08"
+    },
+    {
+      "at": "2026-12-30T15:51:56-05:00",
+      "date": "2026-12-30",
+      "status": "filled",
+      "symbol": "ZETA",
+      "side": "sell",
+      "qty": "20",
+      "price": 36.38,
+      "plain": "SELL 20 ZETA at 36.38"
+    },
+    {
+      "at": "2026-12-30T15:51:57-05:00",
+      "date": "2026-12-30",
+      "status": "filled",
+      "symbol": "OKTA",
+      "side": "sell",
+      "qty": "1",
+      "price": 253.9,
+      "plain": "SELL 1 OKTA at 253.90"
+    },
+    {
+      "at": "2026-12-30T15:51:57-05:00",
+      "date": "2026-12-30",
+      "status": "filled",
+      "symbol": "SN",
+      "side": "sell",
+      "qty": "3",
+      "price": 243.0,
+      "plain": "SELL 3 SN at 243.00"
     }
   ]
 }
