@@ -709,6 +709,23 @@ checks at 09:52 / 12:47 / 15:51 only (saves usage), no always-on watcher.
   Total -$25.76. Cash $4,974.24 (-0.52%), positions.json empty. Bench 7.0460 x SPY 730.31 (15:51) = $5,145.76
   (+2.92%). BEHIND by $171.52. The final report (at 16:12) uses SPY's official close.
 
+### TEST 2 FINAL REPORT (rules v4, Thu 12-17 to Wed 12-30)
+
+- Nothing open: positions.json is empty, cash $4,974.24.
+- Trades (8 buys on 12-17 09:52, 8 sells on 12-30 15:51; no stops hit, no news sales, no refills):
+  ERAS -$29.26, TXG -$12.40, ORKA -$28.38, ACHC +$37.17, TBBB -$32.12, ZETA +$10.00, OKTA +$41.38, SN -$12.15.
+- Ending balance $4,974.24 vs $5,000: -$25.76 (-0.52%).
+- SPY benchmark: 7.0460 shares x official 12-30 close 729.74 = $5,141.75 (+2.84%). SPY won by $167.51.
+- Did the v4 fixes help?
+  - Earnings rule: never came into play (the 12-16 calendar read showed no reports for our 8 stocks; the Nasdaq
+    calendar timed out at every later check, so later dates rest on that one read plus headlines). Untested.
+  - Half slots for jumpy stocks (ERAS, TXG, ORKA, OKTA): mixed. They halved the ERAS and ORKA losses but also
+    capped OKTA, the best stock, at 1 share. The four half-slot stocks lost -$28.66 together; at full size
+    (whole shares of $750) they would have lost about -$15.94. No clear benefit this time.
+- Both tests side by side: test 1 -0.74% (SPY -6.84%), test 2 -0.52% (SPY +2.84%). The picks made
+  roughly nothing both times; test 1 only "won" because SPY fell.
+- Verdict: over 4 weeks this momentum system showed no edge over simply holding SPY. Not ready for real money.
+
 ## Scheduled check-ins
 
 Second test (rules v4), New York time, market days, into this chat. The final report pauses the three check-ins.
